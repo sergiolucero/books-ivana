@@ -41,7 +41,7 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 
 - **Portada (`/`)**: índice de las 11 entradas (págs. 11–157) en tarjetas polaroid, con efecto de revelado al pasar el cursor.
 - **Apertura (`/apertura`)**: nota editorial, instrucciones de uso y tira con las seis esquelas ya procesadas.
-- **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, filmografía y navegación por página anterior/siguiente.
+- **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, breve nota de Wikipedia con enlaces a Wikipedia e IMDb, filmografía, sala de proyección con extractos de YouTube (carga diferida) y navegación por página anterior/siguiente.
 - **Cronología (`/timeline`)**: orden cronológico por año de nacimiento, respetando las marcas tipográficas del libro (`1841–“1890”`, `1926–¿?`).
 - **Marcadores tipográficos** para las esquelas pendientes: Apertura, Larisa Shepitko, Jean Epstein, Jocelyne Saab y Sumiko Haneda.
 - **Accesibilidad**: HTML semántico, textos alternativos por placa, foco visible, `prefers-reduced-motion` y transcripciones con `lang`/`dir`.

@@ -97,6 +97,23 @@ export default function FilmmakerPage() {
         <p className="dossier__dates">{chapter.dates}</p>
         <p className="dossier__summary">{chapter.summary}</p>
 
+        {chapter.wikipedia && (
+          <section className="dossier-section wiki-block">
+            <h2>En Wikipedia</h2>
+            <p className="wiki-extract">{chapter.wikipedia.extract}</p>
+            <div className="external-links">
+              <a href={chapter.wikipedia.url} target="_blank" rel="noreferrer">
+                Wikipedia ({chapter.wikipedia.lang}) ↗
+              </a>
+              {chapter.imdb && (
+                <a href={chapter.imdb} target="_blank" rel="noreferrer">
+                  IMDb ↗
+                </a>
+              )}
+            </div>
+          </section>
+        )}
+
         {chapter.filmography?.length > 0 && (
           <section className="dossier-section">
             <h2>Filmografía</h2>

@@ -571,6 +571,37 @@ main {
   margin-bottom: 0.8rem;
 }
 
+.wiki-extract {
+  font-size: 1.02rem;
+  color: var(--ink-soft);
+  margin: 0 0 1rem;
+}
+
+.external-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.external-links a {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  background: var(--paper-plate);
+  padding: 0.45rem 0.7rem;
+  transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.external-links a:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--paper-plate);
+}
+
 .filmography,
 .link-list {
   list-style: none;

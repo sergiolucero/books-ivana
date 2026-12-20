@@ -26,7 +26,10 @@
     "birthYear": 1935,
     "deathYear": 1967,
     "country": "Irán",
-    "coordinates": [35.6892, 51.389],
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
     "plate": {
       "status": "ready",
       "image": "/images/plaques/forugh-farrokhzad.jpg",
@@ -40,10 +43,29 @@
     },
     "summary": "Poeta y cineasta iraní. Su única película, La casa es negra (1962), convirtió el documental en elegía.",
     "filmography": [
-      { "title": "La casa es negra (Khaneh siah ast)", "year": 1962, "note": "Largometraje documental" }
+      {
+        "title": "La casa es negra (Khaneh siah ast)",
+        "year": 1962,
+        "note": "Largometraje documental"
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "La casa es negra — tráiler (FACETS)",
+        "url": "https://www.youtube.com/watch?v=P_rMOBMhDQA",
+        "note": "Tráiler de distribución de la película (1962)."
+      }
+    ],
+    "wikipedia": {
+      "title": "Forugh Farrokhzad",
+      "lang": "en",
+      "url": "https://en.wikipedia.org/wiki/Forugh_Farrokhzad",
+      "extract": "Forugh Farrokhzad (Teherán, 1934–1967) fue una poeta y cineasta iraní, figura clave de la poesía moderna persa. Su única película, La casa es negra (1962), es un hito del documental poético; murió en un accidente automovilístico a los 32 años."
+    },
+    "imdb": "https://www.imdb.com/name/nm1265720/"
   },
   {
     "id": "jorge-cedron",
@@ -54,7 +76,10 @@
     "birthYear": 1942,
     "deathYear": 1980,
     "country": "Argentina / Francia",
-    "coordinates": [48.8566, 2.3522],
+    "coordinates": [
+      48.8566,
+      2.3522
+    ],
     "plate": {
       "status": "ready",
       "image": "/images/plaques/jorge-cedron.jpg",
@@ -67,10 +92,36 @@
     },
     "summary": "Cineasta argentino, autor de Operación Masacre (1973), adaptación del libro de Rodolfo Walsh; murió en el exilio en París.",
     "filmography": [
-      { "title": "Operación Masacre", "year": 1973, "note": "Largometraje" }
+      {
+        "title": "Operación Masacre",
+        "year": 1973,
+        "note": "Largometraje"
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Operación Masacre — archivo histórico (Canal Siete)",
+        "url": "https://www.youtube.com/watch?v=g1Y92-d-k6Y",
+        "note": "Extracto de archivo de la película (1973)."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Operación Masacre (1973) — película completa",
+        "url": "https://www.youtube.com/watch?v=ZmoNclxdlBk",
+        "note": "Copia completa en dominio público."
+      }
+    ],
+    "wikipedia": {
+      "title": "Jorge Cedrón",
+      "lang": "es",
+      "url": "https://es.wikipedia.org/wiki/Jorge_Cedr%C3%B3n",
+      "extract": "Jorge Cedrón (Buenos Aires, 1942–París, 1980) fue un director de cine, guionista y actor argentino. Dirigió Operación Masacre (1973), adaptación del libro de Rodolfo Walsh, y murió exiliado en Francia."
+    },
+    "imdb": "https://www.imdb.com/name/nm0147826/"
   },
   {
     "id": "larisa-shepitko",
@@ -81,7 +132,10 @@
     "birthYear": 1938,
     "deathYear": 1979,
     "country": "URSS / Ucrania",
-    "coordinates": [48.5956, 37.9999],
+    "coordinates": [
+      48.5956,
+      37.9999
+    ],
     "plate": {
       "status": "placeholder",
       "style": "cyrillic",
@@ -90,11 +144,39 @@
     },
     "summary": "Cineasta soviética nacida en Ucrania. Sus dos largometrajes, Alas (1966) y La ascensión (1977), son hitos del cine de guerra y resistencia.",
     "filmography": [
-      { "title": "Alas (Krylya)", "year": 1966 },
-      { "title": "La ascensión (Voskhozhdenie)", "year": 1977 }
+      {
+        "title": "Alas (Krylya)",
+        "year": 1966
+      },
+      {
+        "title": "La ascensión (Voskhozhdenie)",
+        "year": 1977
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Introducing Larisa Shepitko — Criterion Channel",
+        "url": "https://www.youtube.com/watch?v=b_jPu2xkU4k",
+        "note": "Presentación con extractos de su cine."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "La ascensión (1977) — película completa (Mosfilm)",
+        "url": "https://www.youtube.com/watch?v=v21lQ449T3Y",
+        "note": "Canal oficial de Mosfilm."
+      }
+    ],
+    "wikipedia": {
+      "title": "Larisa Shepitko",
+      "lang": "es",
+      "url": "https://es.wikipedia.org/wiki/Larisa_Shepitko",
+      "extract": "Larisa Shepitko (Artémivsk, 1938–1979) fue una directora de cine y guionista soviética de origen ucraniano, considerada una de las grandes cineastas de todos los tiempos. La ascensión (1977) ganó el Oso de Oro de Berlín; falleció en un accidente de tránsito durante el rodaje de su siguiente película."
+    },
+    "imdb": "https://www.imdb.com/name/nm0791899/"
   },
   {
     "id": "gerhard-friedl",
@@ -105,7 +187,10 @@
     "birthYear": 1967,
     "deathYear": 2009,
     "country": "Austria",
-    "coordinates": [48.2082, 16.3738],
+    "coordinates": [
+      48.2082,
+      16.3738
+    ],
     "plate": {
       "status": "ready",
       "image": "/images/plaques/gerhard-friedl.jpg",
@@ -118,10 +203,29 @@
     },
     "summary": "Documentalista austríaco. Su obra ensaya el humor seco y la observación obstinada del trabajo y las instituciones.",
     "filmography": [
-      { "title": "Hat Wolff von Amerongen Konkursdelikte begangen?", "year": 2004, "note": "Largometraje documental" }
+      {
+        "title": "Hat Wolff von Amerongen Konkursdelikte begangen?",
+        "year": 2004,
+        "note": "Largometraje documental"
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Hat Wolff von Amerongen Konkursdelikte begangen? (2004)",
+        "url": "https://www.youtube.com/watch?v=EDB0EukQsLE",
+        "note": "Película completa con subtítulos en inglés y portugués."
+      }
+    ],
+    "wikipedia": {
+      "title": "Gerhard Friedl",
+      "lang": "de",
+      "url": "https://de.wikipedia.org/wiki/Gerhard_Friedl",
+      "extract": "Gerhard Friedl (Bad Aussee, 1967–Berlín, 2009) fue un cineasta austríaco. Su obra documental, reducida y precisa, incluye Hat Wolff von Amerongen Konkursdelikte begangen? (2004)."
+    },
+    "imdb": "https://www.imdb.com/name/nm0295068/"
   },
   {
     "id": "maya-deren",
@@ -132,7 +236,10 @@
     "birthYear": 1917,
     "deathYear": 1961,
     "country": "Ucrania / EE. UU.",
-    "coordinates": [40.7128, -74.006],
+    "coordinates": [
+      40.7128,
+      -74.006
+    ],
     "plate": {
       "status": "ready",
       "image": "/images/plaques/maya-deren.jpg",
@@ -145,15 +252,48 @@
     },
     "summary": "Pionera del cine experimental estadounidense; convirtió la danza, el ritual y el trance en coreografía fílmica.",
     "filmography": [
-      { "title": "Meshes of the Afternoon", "year": 1943 },
-      { "title": "At Land", "year": 1944 },
-      { "title": "A Study in Choreography for Camera", "year": 1945 },
-      { "title": "Ritual in Transfigured Time", "year": 1946 },
-      { "title": "Meditation on Violence", "year": 1948 },
-      { "title": "The Very Eye of Night", "year": 1958 }
+      {
+        "title": "Meshes of the Afternoon",
+        "year": 1943
+      },
+      {
+        "title": "At Land",
+        "year": 1944
+      },
+      {
+        "title": "A Study in Choreography for Camera",
+        "year": 1945
+      },
+      {
+        "title": "Ritual in Transfigured Time",
+        "year": 1946
+      },
+      {
+        "title": "Meditation on Violence",
+        "year": 1948
+      },
+      {
+        "title": "The Very Eye of Night",
+        "year": 1958
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Meshes of the Afternoon (1943)",
+        "url": "https://www.youtube.com/watch?v=bjtLgNpv5AQ",
+        "note": "Cortometraje completo."
+      }
+    ],
+    "wikipedia": {
+      "title": "Maya Deren",
+      "lang": "es",
+      "url": "https://es.wikipedia.org/wiki/Maya_Deren",
+      "extract": "Maya Deren (Kiev, 1917–Nueva York, 1961) fue cineasta, bailarina, coreógrafa y escritora ucraniana nacionalizada estadounidense. Es una de las principales realizadoras del cine experimental y de vanguardia de los años cuarenta, autora de Meshes of the Afternoon (1943)."
+    },
+    "imdb": "https://www.imdb.com/name/nm0220305/"
   },
   {
     "id": "louis-le-prince",
@@ -164,7 +304,10 @@
     "birthYear": 1841,
     "deathYear": "1890",
     "country": "Francia / Reino Unido / EE. UU.",
-    "coordinates": [53.8008, -1.5491],
+    "coordinates": [
+      53.8008,
+      -1.5491
+    ],
     "plate": {
       "status": "ready",
       "image": "/images/plaques/louis-le-prince.jpg",
@@ -177,11 +320,32 @@
     },
     "summary": "Pionero del cine. Sus filmaciones de Leeds (1888) figuran entre las imágenes en movimiento más antiguas que se conservan.",
     "filmography": [
-      { "title": "Roundhay Garden Scene", "year": 1888 },
-      { "title": "Traffic Crossing Leeds Bridge", "year": 1888 }
+      {
+        "title": "Roundhay Garden Scene",
+        "year": 1888
+      },
+      {
+        "title": "Traffic Crossing Leeds Bridge",
+        "year": 1888
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Roundhay Garden Scene (1888)",
+        "url": "https://www.youtube.com/watch?v=knD2EhjGwWI",
+        "note": "La escena del jardín de Roundhay, 22 segundos."
+      }
+    ],
+    "wikipedia": {
+      "title": "Louis Le Prince",
+      "lang": "es",
+      "url": "https://es.wikipedia.org/wiki/Louis_Le_Prince",
+      "extract": "Louis Aimé Augustin Le Prince (Metz, 1842–desaparecido en Dijon en 1890) fue un artista e inventor francés, considerado por muchos historiadores el verdadero inventor del cine. En 1888 filmó Roundhay Garden Scene y Traffic Crossing Leeds Bridge con una cámara de una sola lente."
+    },
+    "imdb": "https://www.imdb.com/name/nm1284117/"
   },
   {
     "id": "jean-epstein",
@@ -192,7 +356,10 @@
     "birthYear": 1897,
     "deathYear": 1953,
     "country": "Francia",
-    "coordinates": [48.8566, 2.3522],
+    "coordinates": [
+      48.8566,
+      2.3522
+    ],
     "plate": {
       "status": "placeholder",
       "style": "didone",
@@ -201,12 +368,36 @@
     },
     "summary": "Teórico y realizador del cine francés; exploró el primer plano, el litoral y lo fantástico.",
     "filmography": [
-      { "title": "La Coquille et le Clergyman", "year": 1928 },
-      { "title": "Finis Terrae", "year": 1929 },
-      { "title": "Le Tempestaire", "year": 1947 }
+      {
+        "title": "La Coquille et le Clergyman",
+        "year": 1928
+      },
+      {
+        "title": "Finis Terrae",
+        "year": 1929
+      },
+      {
+        "title": "Le Tempestaire",
+        "year": 1947
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Le Tempestaire (1947)",
+        "url": "https://www.youtube.com/watch?v=aUyBJnIRUf0",
+        "note": "Película completa."
+      }
+    ],
+    "wikipedia": {
+      "title": "Jean Epstein",
+      "lang": "es",
+      "url": "https://es.wikipedia.org/wiki/Jean_Epstein",
+      "extract": "Jean Epstein (Varsovia, 1897–París, 1953) fue un teórico y director de cine francés de origen polaco, asociado al impresionismo cinematográfico y al concepto de photogénie. Dirigió una treintena de películas, entre ellas La Coquille et le Clergyman (1928) y Le Tempestaire (1947)."
+    },
+    "imdb": "https://www.imdb.com/name/nm0258477/"
   },
   {
     "id": "chantal-akerman",
@@ -217,7 +408,10 @@
     "birthYear": 1950,
     "deathYear": 2015,
     "country": "Bélgica / Francia",
-    "coordinates": [48.8566, 2.3522],
+    "coordinates": [
+      48.8566,
+      2.3522
+    ],
     "plate": {
       "status": "ready",
       "image": "/images/plaques/chantal-akerman.jpg",
@@ -230,12 +424,43 @@
     },
     "summary": "Cineasta belga afincada en París. El tiempo cotidiano, la intimidad y el desplazamiento estructuran su obra.",
     "filmography": [
-      { "title": "Je, tu, il, elle", "year": 1974 },
-      { "title": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles", "year": 1975 },
-      { "title": "News from Home", "year": 1977 }
+      {
+        "title": "Je, tu, il, elle",
+        "year": 1974
+      },
+      {
+        "title": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+        "year": 1975
+      },
+      {
+        "title": "News from Home",
+        "year": 1977
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Je, tu, il, elle — clip (CINEMATEK)",
+        "url": "https://www.youtube.com/watch?v=g6NBBQ2KjLo",
+        "note": "Extracto restaurado de la película (1974)."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Jeanne Dielman — tráiler (BFI)",
+        "url": "https://www.youtube.com/watch?v=iuP1MN6RNJU",
+        "note": "Tráiler de reestreno en cines."
+      }
+    ],
+    "wikipedia": {
+      "title": "Chantal Akerman",
+      "lang": "es",
+      "url": "https://es.wikipedia.org/wiki/Chantal_Akerman",
+      "extract": "Chantal Akerman (Etterbeek, 1950–París, 2015) fue una directora de cine, artista y profesora belga. Su obra explora la vida cotidiana, la identidad femenina, la intimidad y el desplazamiento; Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles (1975) fue elegida la mejor película de la historia en la encuesta Sight & Sound de 2022."
+    },
+    "imdb": "https://www.imdb.com/name/nm0001901/"
   },
   {
     "id": "jocelyne-saab",
@@ -246,7 +471,10 @@
     "birthYear": 1948,
     "deathYear": 2019,
     "country": "Líbano / Francia",
-    "coordinates": [33.8938, 35.5018],
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
     "plate": {
       "status": "placeholder",
       "style": "arabic",
@@ -255,12 +483,43 @@
     },
     "summary": "Cineasta y fotógrafa libanesa; su obra documenta Beirut, la guerra civil y las diásporas.",
     "filmography": [
-      { "title": "Beyrouth ya Beyrouth", "year": 1975 },
-      { "title": "Une fois pour toutes (Once Upon a Time in Beirut)", "year": 1993 },
-      { "title": "Dunia", "year": 2005 }
+      {
+        "title": "Beyrouth ya Beyrouth",
+        "year": 1975
+      },
+      {
+        "title": "Une fois pour toutes (Once Upon a Time in Beirut)",
+        "year": 1993
+      },
+      {
+        "title": "Dunia",
+        "year": 2005
+      }
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "The Razor's Edge — tráiler de la restauración 4K",
+        "url": "https://www.youtube.com/watch?v=5Gr5tzHrGQQ",
+        "note": "Tráiler oficial de la restauración."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "Beyrouth, ma ville (1982) — extracto restaurado",
+        "url": "https://www.youtube.com/watch?v=_ngpOKQN-3g",
+        "note": "Extracto de la Asociación Jocelyne Saab."
+      }
+    ],
+    "wikipedia": {
+      "title": "Jocelyne Saab",
+      "lang": "en",
+      "url": "https://en.wikipedia.org/wiki/Jocelyne_Saab",
+      "extract": "Jocelyne Saab (Beirut, 1948–París, 2019) fue periodista, fotógrafa y directora de cine franco-libanesa, una de las pioneras del cine libanés. Sus documentales y ficciones abordan la guerra civil, las diásporas y la memoria de Beirut."
+    },
+    "imdb": "https://www.imdb.com/name/nm0754212/"
   },
   {
     "id": "sumiko-haneda",
@@ -271,7 +530,10 @@
     "birthYear": 1926,
     "deathYear": null,
     "country": "Japón",
-    "coordinates": [35.6762, 139.6503],
+    "coordinates": [
+      35.6762,
+      139.6503
+    ],
     "plate": {
       "status": "placeholder",
       "style": "kanji",
@@ -281,6 +543,28 @@
     "summary": "Documentalista japonesa. Su obra temprana es fundamental para entender el documental japonés de posguerra.",
     "filmography": [],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "The Cabbage Butterfly (1968) — completa, subtítulos en inglés",
+        "url": "https://www.youtube.com/watch?v=5hl-Tpy5NQc",
+        "note": "Documental completo (26 min)."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "title": "The Cherry Tree with Gray Blossoms (1977) — final",
+        "url": "https://www.youtube.com/watch?v=gknBKwnEHW0",
+        "note": "Extracto del final de la película."
+      }
+    ],
+    "wikipedia": {
+      "title": "Sumiko Haneda",
+      "lang": "en",
+      "url": "https://en.wikipedia.org/wiki/Sumiko_Haneda",
+      "extract": "Sumiko Haneda (羽田澄子, 1926) es una directora de cine japonesa, una de las documentalistas más destacadas de la posguerra. Su obra da voz a las mujeres y a sus roles en la sociedad; fundó el Festival Internacional de Cine de Mujeres de Tokio (1985–2012)."
+    },
+    "imdb": "https://www.imdb.com/name/nm0359724/"
   }
 ]
