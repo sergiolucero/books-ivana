@@ -1,0 +1,29 @@
+{
+  "id": "jorge-cedron",
+  "page": 39,
+  "name": "Jorge Cedrón",
+  "dates": "1942–1980",
+  "birthYear": 1942,
+  "deathYear": 1980,
+  "country": "Argentina / France",
+  "coordinates": [48.8566, 2.3522],
+  "plaqueImage": "/images/plaques/jorge-cedron.jpg",
+  "plaque": {
+    "language": "fr",
+    "originalText": "JORGE CEDRÓN / CINÉASTE ARGENTIN / EXILÉ EN FRANCE / DEPUIS LE 22 AOÛT... / MORT À PARIS / LE 1ER JUIN 1980",
+    "translation": "Jorge Cedrón / Argentine filmmaker / exiled in France...",
+    "location": "Paris, France"
+  },
+  "summary": "Short editorial note complementing the chapter.",
+  "media": [
+    {
+      "type": "video",
+      "title": "Operación Masacre (1973)",
+      "provider": "youtube",
+      "url": "https://...",
+      "note": "Key film referenced in the esquela."
+    }
+  ],
+  "filmography": [],
+  "links": []
+}
