@@ -1,29 +1,286 @@
-{
-  "id": "jorge-cedron",
-  "page": 39,
-  "name": "Jorge Cedrón",
-  "dates": "1942–1980",
-  "birthYear": 1942,
-  "deathYear": 1980,
-  "country": "Argentina / France",
-  "coordinates": [48.8566, 2.3522],
-  "plaqueImage": "/images/plaques/jorge-cedron.jpg",
-  "plaque": {
-    "language": "fr",
-    "originalText": "JORGE CEDRÓN / CINÉASTE ARGENTIN / EXILÉ EN FRANCE / DEPUIS LE 22 AOÛT... / MORT À PARIS / LE 1ER JUIN 1980",
-    "translation": "Jorge Cedrón / Argentine filmmaker / exiled in France...",
-    "location": "Paris, France"
+[
+  {
+    "id": "apertura",
+    "order": 0,
+    "page": 11,
+    "name": "Apertura",
+    "dates": "—",
+    "country": "Chile",
+    "plate": {
+      "status": "placeholder",
+      "style": "apertura",
+      "language": "es",
+      "alt": "Marcador tipográfico de la apertura del libro."
+    },
+    "summary": "Nota inicial del libro: el encuadre de la performance mortuoria, la lógica de la esquela y las reglas de este compañero de lectura.",
+    "filmography": [],
+    "links": [],
+    "media": []
   },
-  "summary": "Short editorial note complementing the chapter.",
-  "media": [
-    {
-      "type": "video",
-      "title": "Operación Masacre (1973)",
-      "provider": "youtube",
-      "url": "https://...",
-      "note": "Key film referenced in the esquela."
-    }
-  ],
-  "filmography": [],
-  "links": []
-}
+  {
+    "id": "forugh-farrokhzad",
+    "order": 1,
+    "page": 19,
+    "name": "Forugh Farrokhzad",
+    "dates": "1935–1967",
+    "birthYear": 1935,
+    "deathYear": 1967,
+    "country": "Irán",
+    "coordinates": [35.6892, 51.389],
+    "plate": {
+      "status": "ready",
+      "image": "/images/plaques/forugh-farrokhzad.jpg",
+      "thumb": "/images/plaques/thumbs/forugh-farrokhzad.jpg",
+      "language": "fa",
+      "dir": "rtl",
+      "alt": "Caligrafía persa con líneas de un poema y el nombre de Forugh Farrokhzad sobre papel gris, con el año ۱۳۴۲ al pie.",
+      "originalText": "درودی گفت و رفت […] / […] بر دل ما نهاد / […] جانکاهش تنها گذاشت / […] اندوهش سر کنیم / فروغ فرخزاد / ۱۳۴۲",
+      "translation": "Dijo un saludo y se fue […] / […] dejó en nuestro corazón / […] dejó sola su pena / […] sigamos con su tristeza / Forugh Farrokhzad / 1342 (1963–1964)",
+      "caption": "Página con poema caligrafiado y año persa ۱۳۴۲."
+    },
+    "summary": "Poeta y cineasta iraní. Su única película, La casa es negra (1962), convirtió el documental en elegía.",
+    "filmography": [
+      { "title": "La casa es negra (Khaneh siah ast)", "year": 1962, "note": "Largometraje documental" }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "jorge-cedron",
+    "order": 2,
+    "page": 39,
+    "name": "Jorge Cedrón",
+    "dates": "1942–1980",
+    "birthYear": 1942,
+    "deathYear": 1980,
+    "country": "Argentina / Francia",
+    "coordinates": [48.8566, 2.3522],
+    "plate": {
+      "status": "ready",
+      "image": "/images/plaques/jorge-cedron.jpg",
+      "thumb": "/images/plaques/thumbs/jorge-cedron.jpg",
+      "language": "fr",
+      "alt": "Placa de granito con inscripción francesa: Jorge Cedrón, cineasta argentino exiliado en Francia, muerto en París el 1 de junio de 1980.",
+      "originalText": "JORGE CEDRÓN / CINÉASTE ARGENTIN / EXILÉ EN FRANCE / DEPUIS LE 22 AOÛT […] / […] A BUENOS AIRES / […] LE 25 AVRIL 1942 / MORT À PARIS / LE 1ER JUIN 1980",
+      "translation": "Jorge Cedrón / cineasta argentino / exiliado en Francia / desde el 22 de agosto de […] / […] en Buenos Aires / […] el 25 de abril de 1942 / murió en París / el 1 de junio de 1980",
+      "caption": "Placa conmemorativa en París."
+    },
+    "summary": "Cineasta argentino, autor de Operación Masacre (1973), adaptación del libro de Rodolfo Walsh; murió en el exilio en París.",
+    "filmography": [
+      { "title": "Operación Masacre", "year": 1973, "note": "Largometraje" }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "larisa-shepitko",
+    "order": 3,
+    "page": 53,
+    "name": "Larisa Shepitko",
+    "dates": "1938–1979",
+    "birthYear": 1938,
+    "deathYear": 1979,
+    "country": "URSS / Ucrania",
+    "coordinates": [48.5956, 37.9999],
+    "plate": {
+      "status": "placeholder",
+      "style": "cyrillic",
+      "language": "ru",
+      "alt": "Marcador tipográfico con el nombre Лариса Шепитько en caracteres cirílicos y las fechas 1938–1979."
+    },
+    "summary": "Cineasta soviética nacida en Ucrania. Sus dos largometrajes, Alas (1966) y La ascensión (1977), son hitos del cine de guerra y resistencia.",
+    "filmography": [
+      { "title": "Alas (Krylya)", "year": 1966 },
+      { "title": "La ascensión (Voskhozhdenie)", "year": 1977 }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "gerhard-friedl",
+    "order": 4,
+    "page": 71,
+    "name": "Gerhard Friedl",
+    "dates": "1967–2009",
+    "birthYear": 1967,
+    "deathYear": 2009,
+    "country": "Austria",
+    "coordinates": [48.2082, 16.3738],
+    "plate": {
+      "status": "ready",
+      "image": "/images/plaques/gerhard-friedl.jpg",
+      "thumb": "/images/plaques/thumbs/gerhard-friedl.jpg",
+      "language": "de",
+      "alt": "Página negra con el nombre Gerhard Friedl en letra gótica desgastada y las fechas 1967–2009.",
+      "originalText": "Gerhard Friedl / 1967 – 2009",
+      "translation": "Gerhard Friedl / 1967 – 2009",
+      "caption": "Página negra con tipografía gótica desgastada."
+    },
+    "summary": "Documentalista austríaco. Su obra ensaya el humor seco y la observación obstinada del trabajo y las instituciones.",
+    "filmography": [
+      { "title": "Hat Wolff von Amerongen Konkursdelikte begangen?", "year": 2004, "note": "Largometraje documental" }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "maya-deren",
+    "order": 5,
+    "page": 77,
+    "name": "Maya Deren",
+    "dates": "1917–1961",
+    "birthYear": 1917,
+    "deathYear": 1961,
+    "country": "Ucrania / EE. UU.",
+    "coordinates": [40.7128, -74.006],
+    "plate": {
+      "status": "ready",
+      "image": "/images/plaques/maya-deren.jpg",
+      "thumb": "/images/plaques/thumbs/maya-deren.jpg",
+      "language": "en",
+      "alt": "Página gris con el nombre Maya Deren y sus fechas 1917–1961 en tipografía especular y desenfocada.",
+      "originalText": "Maya Deren / 1917 – 1961",
+      "translation": "Maya Deren / 1917 – 1961",
+      "caption": "La letra aparece espejada por decisión gráfica de la página."
+    },
+    "summary": "Pionera del cine experimental estadounidense; convirtió la danza, el ritual y el trance en coreografía fílmica.",
+    "filmography": [
+      { "title": "Meshes of the Afternoon", "year": 1943 },
+      { "title": "At Land", "year": 1944 },
+      { "title": "A Study in Choreography for Camera", "year": 1945 },
+      { "title": "Ritual in Transfigured Time", "year": 1946 },
+      { "title": "Meditation on Violence", "year": 1948 },
+      { "title": "The Very Eye of Night", "year": 1958 }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "louis-le-prince",
+    "order": 6,
+    "page": 95,
+    "name": "Louis Le Prince",
+    "dates": "1841–“1890”",
+    "birthYear": 1841,
+    "deathYear": "1890",
+    "country": "Francia / Reino Unido / EE. UU.",
+    "coordinates": [53.8008, -1.5491],
+    "plate": {
+      "status": "ready",
+      "image": "/images/plaques/louis-le-prince.jpg",
+      "thumb": "/images/plaques/thumbs/louis-le-prince.jpg",
+      "language": "en",
+      "alt": "Página negra con texto en inglés sobre Louis Le Prince, su cámara de una lente y las filmaciones de Leeds Bridge.",
+      "originalText": "LOUIS LE PRINCE / […] August Le Prince / […] where he exp[…] / […]matography. In 18[…] / […]a one-lens came[…] / […]filmed Leeds Bri[…] / […]sh Waterways b[…] / […]e were probably t[…] / […]’s first successf[…]",
+      "translation": "Texto en inglés sobre Louis Le Prince, su cámara de una lente y las primeras filmaciones en Leeds Bridge y los canales de Leeds (líneas cortadas por el borde de la página).",
+      "caption": "Página negra, texto en inglés con cortes deliberados."
+    },
+    "summary": "Pionero del cine. Sus filmaciones de Leeds (1888) figuran entre las imágenes en movimiento más antiguas que se conservan.",
+    "filmography": [
+      { "title": "Roundhay Garden Scene", "year": 1888 },
+      { "title": "Traffic Crossing Leeds Bridge", "year": 1888 }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "jean-epstein",
+    "order": 7,
+    "page": 107,
+    "name": "Jean Epstein",
+    "dates": "1897–1953",
+    "birthYear": 1897,
+    "deathYear": 1953,
+    "country": "Francia",
+    "coordinates": [48.8566, 2.3522],
+    "plate": {
+      "status": "placeholder",
+      "style": "didone",
+      "language": "fr",
+      "alt": "Marcador tipográfico con el nombre Jean Epstein en letra didona y las fechas 1897–1953."
+    },
+    "summary": "Teórico y realizador del cine francés; exploró el primer plano, el litoral y lo fantástico.",
+    "filmography": [
+      { "title": "La Coquille et le Clergyman", "year": 1928 },
+      { "title": "Finis Terrae", "year": 1929 },
+      { "title": "Le Tempestaire", "year": 1947 }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "chantal-akerman",
+    "order": 8,
+    "page": 121,
+    "name": "Chantal Akerman",
+    "dates": "1950–2015",
+    "birthYear": 1950,
+    "deathYear": 2015,
+    "country": "Bélgica / Francia",
+    "coordinates": [48.8566, 2.3522],
+    "plate": {
+      "status": "ready",
+      "image": "/images/plaques/chantal-akerman.jpg",
+      "thumb": "/images/plaques/thumbs/chantal-akerman.jpg",
+      "language": "fr",
+      "alt": "Collage en blanco y negro de cuadernos de rodaje manuscritos en francés, bandas blancas y un rostro fragmentado.",
+      "originalText": "« […] lettre avec […] » / « […] elle […] »",
+      "translation": "Notas manuscritas en francés, numeradas por escenas, y un rostro fragmentado entre bandas blancas.",
+      "caption": "Identificación del collage pendiente de confirmar con la autora."
+    },
+    "summary": "Cineasta belga afincada en París. El tiempo cotidiano, la intimidad y el desplazamiento estructuran su obra.",
+    "filmography": [
+      { "title": "Je, tu, il, elle", "year": 1974 },
+      { "title": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles", "year": 1975 },
+      { "title": "News from Home", "year": 1977 }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "jocelyne-saab",
+    "order": 9,
+    "page": 133,
+    "name": "Jocelyne Saab",
+    "dates": "1948–2019",
+    "birthYear": 1948,
+    "deathYear": 2019,
+    "country": "Líbano / Francia",
+    "coordinates": [33.8938, 35.5018],
+    "plate": {
+      "status": "placeholder",
+      "style": "arabic",
+      "language": "fr",
+      "alt": "Marcador tipográfico con el nombre Jocelyne Saab y las fechas 1948–2019."
+    },
+    "summary": "Cineasta y fotógrafa libanesa; su obra documenta Beirut, la guerra civil y las diásporas.",
+    "filmography": [
+      { "title": "Beyrouth ya Beyrouth", "year": 1975 },
+      { "title": "Une fois pour toutes (Once Upon a Time in Beirut)", "year": 1993 },
+      { "title": "Dunia", "year": 2005 }
+    ],
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "sumiko-haneda",
+    "order": 10,
+    "page": 157,
+    "name": "Sumiko Haneda",
+    "dates": "1926–¿?",
+    "birthYear": 1926,
+    "deathYear": null,
+    "country": "Japón",
+    "coordinates": [35.6762, 139.6503],
+    "plate": {
+      "status": "placeholder",
+      "style": "kanji",
+      "language": "ja",
+      "alt": "Marcador tipográfico con el nombre Sumiko Haneda, 羽田澄子, y las fechas 1926–¿?."
+    },
+    "summary": "Documentalista japonesa. Su obra temprana es fundamental para entender el documental japonés de posguerra.",
+    "filmography": [],
+    "links": [],
+    "media": []
+  }
+]

@@ -1,0 +1,112 @@
+# Performance mortuoria — Compañero de lectura
+
+Compañero web de *Performance mortuoria: Colección de esquelas cinematográficas*, de **Ivana Peric Maluk** (Pólvora Editorial). Una sala de proyección y dossier estático, ordenado por las páginas del libro: once esquelas, diez cineastas y las películas que sus muertes dejan abiertas.
+
+<img src="public/images/plaques/gerhard-friedl.jpg" alt="Esquela de Gerhard Friedl: página negra con su nombre en letra gótica desgastada y las fechas 1967–2009" width="300" align="right" />
+
+La portada reúne las esquelas como tarjetas tipo polaroid. Al abrir una ficha se ve la página del libro tratada como placa editorial, junto a su transcripción, traducción, reseña, filmografía y enlaces de proyección. Las esquelas que aún no se han fotografiado se muestran como marcadores tipográficos en espera de su imagen.
+
+Construido con **Vite + React**, sin backend: un build estático que puede publicarse en GitHub Pages o DigitalOcean bajo un subdominio de `quant.cl`.
+
+<br clear="right" />
+
+## Inicio rápido
+
+Requisitos: **Node.js 20+** y npm.
+
+```bash
+# Git Bash / macOS / Linux
+./start.sh
+```
+
+```bat
+:: Windows (cmd o PowerShell)
+start.bat
+```
+
+El script instala las dependencias la primera vez (si falta `node_modules`) y levanta el servidor de desarrollo con el navegador abierto. Por defecto queda en `http://localhost:5173`.
+
+Alternativa manual:
+
+```bash
+npm install
+npm run dev      # desarrollo
+npm run build    # build de producción en dist/
+npm run preview  # previsualizar el build
+```
+
+Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
+
+## Qué incluye
+
+- **Portada (`/`)**: índice de las 11 entradas (págs. 11–157) en tarjetas polaroid, con efecto de revelado al pasar el cursor.
+- **Apertura (`/apertura`)**: nota editorial, instrucciones de uso y tira con las seis esquelas ya procesadas.
+- **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, filmografía y navegación por página anterior/siguiente.
+- **Cronología (`/timeline`)**: orden cronológico por año de nacimiento, respetando las marcas tipográficas del libro (`1841–“1890”`, `1926–¿?`).
+- **Marcadores tipográficos** para las esquelas pendientes: Apertura, Larisa Shepitko, Jean Epstein, Jocelyne Saab y Sumiko Haneda.
+- **Accesibilidad**: HTML semántico, textos alternativos por placa, foco visible, `prefers-reduced-motion` y transcripciones con `lang`/`dir`.
+
+### Esquelas procesadas
+
+| Página | Cineasta | Slug | Estado |
+| :--- | :--- | :--- | :--- |
+| 19 | Forugh Farrokhzad | `forugh-farrokhzad` | Lista |
+| 39 | Jorge Cedrón | `jorge-cedron` | Lista |
+| 71 | Gerhard Friedl | `gerhard-friedl` | Lista |
+| 77 | Maya Deren | `maya-deren` | Lista |
+| 95 | Louis Le Prince | `louis-le-prince` | Lista |
+| 121 | Chantal Akerman | `chantal-akerman` | Lista — identificación del collage pendiente de confirmar |
+
+Las seis placas están en `public/images/plaques/` (1000×1333) con miniaturas en `plaques/thumbs/` (400×533). La hoja de contacto para revisión está en [`docs/plates-contact-sheet.jpg`](docs/plates-contact-sheet.jpg).
+
+## Pipeline de imágenes
+
+Los originales fotografiados viven en `source-images/` (fuera de `public/`). El script `scripts/process-plates.py` corrige la perspectiva de cada página, elimina sombras, aplica un duotono de archivo (`#1a1714` → `#f4f1ea`) y exporta las placas web.
+
+```bash
+python scripts/process-plates.py
+```
+
+Requiere Python 3 con OpenCV y NumPy. Para añadir una esquela nueva: colocar la foto en `source-images/`, agregar su slug y coordenadas en `PLATES` dentro del script y volver a ejecutarlo.
+
+## Estructura
+
+```text
+├── Plan.md                  # Plan editorial, técnico y de diseño
+├── IVANA.txt                # Notas de la autora
+├── README.md
+├── start.sh / start.bat     # Scripts de lanzamiento
+├── source-images/           # Fotos originales de las páginas
+├── scripts/process-plates.py
+├── docs/plates-contact-sheet.jpg
+├── public/images/plaques/   # Placas procesadas + thumbs/
+└── src/
+    ├── data/chapters.json   # 11 capítulos: metadatos, placas, transcripciones
+    ├── components/          # NavHeader, PolaroidCard, PlateViewer, ScreeningRoom
+    ├── pages/               # Home, Apertura, FilmmakerPage, TimelineView
+    ├── App.jsx, main.jsx, index.css, assets.js
+```
+
+El contenido se edita en `src/data/chapters.json`. Cada capítulo incluye su página, fechas, país, coordenadas, objeto `plate` (`image`, `thumb`, `alt`, `language`, `dir`, `originalText`, `translation`, `caption`) y `filmography`/`media`/`links`.
+
+## Publicación
+
+`vite.config.js` usa `base: './'` y el enrutado es por hash (`HashRouter`), de modo que el build de `dist/` funciona tanto en la raíz de un dominio como en un subdirectorio de GitHub Pages (`performance.quant.cl`, `sergiolucero.github.io/books-ivana/`).
+
+```bash
+npm run build
+# publicar el contenido de dist/
+```
+
+## Estado y pendientes
+
+- Confirmar con la autora que el collage `f26e4aff…` corresponde a Chantal Akerman (y no a Jocelyne Saab).
+- Fotografiar las esquelas faltantes (Apertura, Shepitko, Epstein, Saab, Haneda) y añadirlas al pipeline.
+- Añadir portada del libro (`public/images/cover.jpg`) y audio si se decide incluir en v1.
+- Revisar enlaces y licencias de las películas antes de activar la sala de proyección.
+
+Ver [`Plan.md`](Plan.md) para el detalle completo de diseño, modelo de datos y hoja de ruta.
+
+## Créditos
+
+Libro y textos © Ivana Peric Maluk / Pólvora Editorial. Este sitio es un compañero de lectura independiente; las placas provienen de fotografías del ejemplar físico.

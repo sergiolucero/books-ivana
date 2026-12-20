@@ -1,0 +1,34 @@
+import { Link, NavLink } from 'react-router-dom'
+import chapters from '../data/chapters.json'
+
+const sorted = [...chapters].sort((a, b) => a.page - b.page)
+
+export default function NavHeader() {
+  return (
+    <header className="site-header">
+      <div className="site-header__top">
+        <Link to="/" className="brand">
+          <span className="brand__title">Performance mortuoria</span>
+          <span className="brand__sub">Compañero de lectura</span>
+        </Link>
+        <nav className="site-nav" aria-label="Navegación principal">
+          <NavLink to="/" end>Portada</NavLink>
+          <NavLink to="/apertura">Apertura</NavLink>
+          <NavLink to="/timeline">Cronología</NavLink>
+        </nav>
+      </div>
+      <nav className="page-bar" aria-label="Índice por páginas">
+        {sorted.map((c) => (
+          <Link
+            key={c.id}
+            to={c.id === 'apertura' ? '/apertura' : `/chapter/${c.id}`}
+            className="page-bar__item"
+            title={c.name}
+          >
+            {c.page}
+          </Link>
+        ))}
+      </nav>
+    </header>
+  )
+}
