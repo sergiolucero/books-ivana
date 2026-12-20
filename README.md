@@ -43,6 +43,8 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 - **Apertura (`/apertura`)**: nota editorial, instrucciones de uso y tira con las seis esquelas ya procesadas.
 - **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, breve nota de Wikipedia con enlaces a Wikipedia e IMDb, filmografía, sala de proyección con extractos de YouTube (carga diferida) y navegación por página anterior/siguiente.
 - **Cronología (`/timeline`)**: orden cronológico por año de nacimiento, respetando las marcas tipográficas del libro (`1841–“1890”`, `1926–¿?`).
+- **Mapa (`/mapa`)**: mapa mundial interactivo (SVG con datos Natural Earth) con nacimientos, muertes, exilios y rodajes; los puntos llevan el número de página y enlazan a cada esquela.
+- **Esquelas relacionadas**: cada ficha sugiere otros capítulos del libro con una breve razón editorial del vínculo.
 - **Marcadores tipográficos** para las esquelas pendientes: Apertura, Larisa Shepitko, Jean Epstein, Jocelyne Saab y Sumiko Haneda.
 - **Accesibilidad**: HTML semántico, textos alternativos por placa, foco visible, `prefers-reduced-motion` y transcripciones con `lang`/`dir`.
 
@@ -82,8 +84,9 @@ Requiere Python 3 con OpenCV y NumPy. Para añadir una esquela nueva: colocar la
 ├── public/images/plaques/   # Placas procesadas + thumbs/
 └── src/
     ├── data/chapters.json   # 11 capítulos: metadatos, placas, transcripciones
+    ├── data/worldLand.js    # Silueta mundial (Natural Earth 110m, dominio público)
     ├── components/          # NavHeader, PolaroidCard, PlateViewer, ScreeningRoom
-    ├── pages/               # Home, Apertura, FilmmakerPage, TimelineView
+    ├── pages/               # Home, Apertura, FilmmakerPage, TimelineView, MapView
     ├── App.jsx, main.jsx, index.css, assets.js
 ```
 

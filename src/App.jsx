@@ -4,6 +4,7 @@ import Home from './pages/Home.jsx'
 import Apertura from './pages/Apertura.jsx'
 import FilmmakerPage from './pages/FilmmakerPage.jsx'
 import TimelineView from './pages/TimelineView.jsx'
+import MapView from './pages/MapView.jsx'
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
           <Route path="/apertura" element={<Apertura />} />
           <Route path="/chapter/:slug" element={<FilmmakerPage />} />
           <Route path="/timeline" element={<TimelineView />} />
+          <Route path="/mapa" element={<MapView />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

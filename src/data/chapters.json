@@ -65,7 +65,26 @@
       "url": "https://en.wikipedia.org/wiki/Forugh_Farrokhzad",
       "extract": "Forugh Farrokhzad (Teherán, 1934–1967) fue una poeta y cineasta iraní, figura clave de la poesía moderna persa. Su única película, La casa es negra (1962), es un hito del documental poético; murió en un accidente automovilístico a los 32 años."
     },
-    "imdb": "https://www.imdb.com/name/nm1265720/"
+    "imdb": "https://www.imdb.com/name/nm1265720/",
+    "places": [
+      {
+        "label": "Teherán — nacimiento (1934)",
+        "coordinates": [
+          35.6892,
+          51.389
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "larisa-shepitko",
+        "reason": "Cineastas mujeres de obra breve y muerte temprana; ambas convirtieron la imagen en elegía."
+      },
+      {
+        "id": "chantal-akerman",
+        "reason": "Escritura, poesía e intimidad como materia cinematográfica."
+      }
+    ]
   },
   {
     "id": "jorge-cedron",
@@ -121,7 +140,33 @@
       "url": "https://es.wikipedia.org/wiki/Jorge_Cedr%C3%B3n",
       "extract": "Jorge Cedrón (Buenos Aires, 1942–París, 1980) fue un director de cine, guionista y actor argentino. Dirigió Operación Masacre (1973), adaptación del libro de Rodolfo Walsh, y murió exiliado en Francia."
     },
-    "imdb": "https://www.imdb.com/name/nm0147826/"
+    "imdb": "https://www.imdb.com/name/nm0147826/",
+    "places": [
+      {
+        "label": "Buenos Aires — nacimiento (1942)",
+        "coordinates": [
+          -34.6037,
+          -58.3816
+        ]
+      },
+      {
+        "label": "París — exilio y muerte (1980)",
+        "coordinates": [
+          48.8566,
+          2.3522
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "larisa-shepitko",
+        "reason": "Violencia política y resistencia: dos miradas sobre el poder y la muerte."
+      },
+      {
+        "id": "jocelyne-saab",
+        "reason": "Cine político, violencia y exilio; dos obras que cartografían la diáspora."
+      }
+    ]
   },
   {
     "id": "larisa-shepitko",
@@ -176,7 +221,37 @@
       "url": "https://es.wikipedia.org/wiki/Larisa_Shepitko",
       "extract": "Larisa Shepitko (Artémivsk, 1938–1979) fue una directora de cine y guionista soviética de origen ucraniano, considerada una de las grandes cineastas de todos los tiempos. La ascensión (1977) ganó el Oso de Oro de Berlín; falleció en un accidente de tránsito durante el rodaje de su siguiente película."
     },
-    "imdb": "https://www.imdb.com/name/nm0791899/"
+    "imdb": "https://www.imdb.com/name/nm0791899/",
+    "places": [
+      {
+        "label": "Artémivsk (Bakhmut) — nacimiento (1938)",
+        "coordinates": [
+          48.5956,
+          37.9999
+        ]
+      },
+      {
+        "label": "Tver (óblast de Kalinin) — muerte (1979)",
+        "coordinates": [
+          56.8587,
+          35.9006
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "forugh-farrokhzad",
+        "reason": "Cineastas mujeres de obra breve y muerte temprana; ambas convirtieron la imagen en elegía."
+      },
+      {
+        "id": "jorge-cedron",
+        "reason": "Violencia política y resistencia: dos miradas sobre el poder y la muerte."
+      },
+      {
+        "id": "jocelyne-saab",
+        "reason": "Guerra, memoria y resistencia desde la mirada de una cineasta."
+      }
+    ]
   },
   {
     "id": "gerhard-friedl",
@@ -225,7 +300,33 @@
       "url": "https://de.wikipedia.org/wiki/Gerhard_Friedl",
       "extract": "Gerhard Friedl (Bad Aussee, 1967–Berlín, 2009) fue un cineasta austríaco. Su obra documental, reducida y precisa, incluye Hat Wolff von Amerongen Konkursdelikte begangen? (2004)."
     },
-    "imdb": "https://www.imdb.com/name/nm0295068/"
+    "imdb": "https://www.imdb.com/name/nm0295068/",
+    "places": [
+      {
+        "label": "Bad Aussee — nacimiento (1967)",
+        "coordinates": [
+          47.6106,
+          13.7836
+        ]
+      },
+      {
+        "label": "Berlín — muerte (2009)",
+        "coordinates": [
+          52.52,
+          13.405
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "chantal-akerman",
+        "reason": "Minimalismo y tiempo cotidiano: el trabajo y la espera como forma fílmica."
+      },
+      {
+        "id": "sumiko-haneda",
+        "reason": "Documental de observación: trabajo, instituciones y tiempo cotidiano."
+      }
+    ]
   },
   {
     "id": "maya-deren",
@@ -293,7 +394,37 @@
       "url": "https://es.wikipedia.org/wiki/Maya_Deren",
       "extract": "Maya Deren (Kiev, 1917–Nueva York, 1961) fue cineasta, bailarina, coreógrafa y escritora ucraniana nacionalizada estadounidense. Es una de las principales realizadoras del cine experimental y de vanguardia de los años cuarenta, autora de Meshes of the Afternoon (1943)."
     },
-    "imdb": "https://www.imdb.com/name/nm0220305/"
+    "imdb": "https://www.imdb.com/name/nm0220305/",
+    "places": [
+      {
+        "label": "Kiev — nacimiento (1917)",
+        "coordinates": [
+          50.4501,
+          30.5234
+        ]
+      },
+      {
+        "label": "Nueva York — muerte (1961)",
+        "coordinates": [
+          40.7128,
+          -74.006
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "louis-le-prince",
+        "reason": "Del primer registro del movimiento a la construcción del tiempo cinematográfico."
+      },
+      {
+        "id": "jean-epstein",
+        "reason": "Vanguardia, impresionismo y teoría del cine: la imagen como experiencia."
+      },
+      {
+        "id": "chantal-akerman",
+        "reason": "Ritual, tiempo y experimentación formal; dos radicales del cine de autor."
+      }
+    ]
   },
   {
     "id": "louis-le-prince",
@@ -345,7 +476,40 @@
       "url": "https://es.wikipedia.org/wiki/Louis_Le_Prince",
       "extract": "Louis Aimé Augustin Le Prince (Metz, 1842–desaparecido en Dijon en 1890) fue un artista e inventor francés, considerado por muchos historiadores el verdadero inventor del cine. En 1888 filmó Roundhay Garden Scene y Traffic Crossing Leeds Bridge con una cámara de una sola lente."
     },
-    "imdb": "https://www.imdb.com/name/nm1284117/"
+    "imdb": "https://www.imdb.com/name/nm1284117/",
+    "places": [
+      {
+        "label": "Metz — nacimiento (1841/1842)",
+        "coordinates": [
+          49.1193,
+          6.1757
+        ]
+      },
+      {
+        "label": "Leeds — rodajes de 1888",
+        "coordinates": [
+          53.8008,
+          -1.5491
+        ]
+      },
+      {
+        "label": "Dijon — última vez visto (1890)",
+        "coordinates": [
+          47.322,
+          5.0415
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "maya-deren",
+        "reason": "Del primer registro del movimiento a la construcción del tiempo cinematográfico."
+      },
+      {
+        "id": "jean-epstein",
+        "reason": "Los orígenes del cine francés: invención técnica y primer pensamiento teórico."
+      }
+    ]
   },
   {
     "id": "jean-epstein",
@@ -397,7 +561,33 @@
       "url": "https://es.wikipedia.org/wiki/Jean_Epstein",
       "extract": "Jean Epstein (Varsovia, 1897–París, 1953) fue un teórico y director de cine francés de origen polaco, asociado al impresionismo cinematográfico y al concepto de photogénie. Dirigió una treintena de películas, entre ellas La Coquille et le Clergyman (1928) y Le Tempestaire (1947)."
     },
-    "imdb": "https://www.imdb.com/name/nm0258477/"
+    "imdb": "https://www.imdb.com/name/nm0258477/",
+    "places": [
+      {
+        "label": "Varsovia — nacimiento (1897)",
+        "coordinates": [
+          52.2297,
+          21.0122
+        ]
+      },
+      {
+        "label": "París — muerte (1953)",
+        "coordinates": [
+          48.8566,
+          2.3522
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "maya-deren",
+        "reason": "Vanguardia, impresionismo y teoría del cine: la imagen como experiencia."
+      },
+      {
+        "id": "louis-le-prince",
+        "reason": "Los orígenes del cine francés: invención técnica y primer pensamiento teórico."
+      }
+    ]
   },
   {
     "id": "chantal-akerman",
@@ -460,7 +650,37 @@
       "url": "https://es.wikipedia.org/wiki/Chantal_Akerman",
       "extract": "Chantal Akerman (Etterbeek, 1950–París, 2015) fue una directora de cine, artista y profesora belga. Su obra explora la vida cotidiana, la identidad femenina, la intimidad y el desplazamiento; Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles (1975) fue elegida la mejor película de la historia en la encuesta Sight & Sound de 2022."
     },
-    "imdb": "https://www.imdb.com/name/nm0001901/"
+    "imdb": "https://www.imdb.com/name/nm0001901/",
+    "places": [
+      {
+        "label": "Etterbeek (Bruselas) — nacimiento (1950)",
+        "coordinates": [
+          50.8384,
+          4.39
+        ]
+      },
+      {
+        "label": "París — muerte (2015)",
+        "coordinates": [
+          48.8566,
+          2.3522
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "forugh-farrokhzad",
+        "reason": "Escritura, poesía e intimidad como materia cinematográfica."
+      },
+      {
+        "id": "gerhard-friedl",
+        "reason": "Minimalismo y tiempo cotidiano: el trabajo y la espera como forma fílmica."
+      },
+      {
+        "id": "maya-deren",
+        "reason": "Ritual, tiempo y experimentación formal; dos radicales del cine de autor."
+      }
+    ]
   },
   {
     "id": "jocelyne-saab",
@@ -519,7 +739,37 @@
       "url": "https://en.wikipedia.org/wiki/Jocelyne_Saab",
       "extract": "Jocelyne Saab (Beirut, 1948–París, 2019) fue periodista, fotógrafa y directora de cine franco-libanesa, una de las pioneras del cine libanés. Sus documentales y ficciones abordan la guerra civil, las diásporas y la memoria de Beirut."
     },
-    "imdb": "https://www.imdb.com/name/nm0754212/"
+    "imdb": "https://www.imdb.com/name/nm0754212/",
+    "places": [
+      {
+        "label": "Beirut — nacimiento (1948)",
+        "coordinates": [
+          33.8938,
+          35.5018
+        ]
+      },
+      {
+        "label": "París — muerte (2019)",
+        "coordinates": [
+          48.8566,
+          2.3522
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "jorge-cedron",
+        "reason": "Cine político, violencia y exilio; dos obras que cartografían la diáspora."
+      },
+      {
+        "id": "larisa-shepitko",
+        "reason": "Guerra, memoria y resistencia desde la mirada de una cineasta."
+      },
+      {
+        "id": "sumiko-haneda",
+        "reason": "Documental y memoria de mujeres en sociedades marcadas por la guerra y la posguerra."
+      }
+    ]
   },
   {
     "id": "sumiko-haneda",
@@ -565,6 +815,25 @@
       "url": "https://en.wikipedia.org/wiki/Sumiko_Haneda",
       "extract": "Sumiko Haneda (羽田澄子, 1926) es una directora de cine japonesa, una de las documentalistas más destacadas de la posguerra. Su obra da voz a las mujeres y a sus roles en la sociedad; fundó el Festival Internacional de Cine de Mujeres de Tokio (1985–2012)."
     },
-    "imdb": "https://www.imdb.com/name/nm0359724/"
+    "imdb": "https://www.imdb.com/name/nm0359724/",
+    "places": [
+      {
+        "label": "Tokio — nacimiento (1926)",
+        "coordinates": [
+          35.6762,
+          139.6503
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "gerhard-friedl",
+        "reason": "Documental de observación: trabajo, instituciones y tiempo cotidiano."
+      },
+      {
+        "id": "jocelyne-saab",
+        "reason": "Documental y memoria de mujeres en sociedades marcadas por la guerra y la posguerra."
+      }
+    ]
   }
 ]

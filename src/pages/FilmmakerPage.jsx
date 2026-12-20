@@ -141,6 +141,36 @@ export default function FilmmakerPage() {
 
         <ScreeningRoom media={chapter.media} />
 
+        {chapter.related?.length > 0 && (
+          <section className="dossier-section related-section">
+            <h2>Esquelas relacionadas</h2>
+            <div className="related-grid">
+              {chapter.related.map(({ id, reason }) => {
+                const rel = chapters.find((c) => c.id === id)
+                if (!rel) return null
+                const rp = rel.plate || {}
+                const ready = rp.status === 'ready' && rp.image
+                return (
+                  <Link key={id} to={`/chapter/${id}`} className="related-card">
+                    {ready ? (
+                      <img src={asset(rp.thumb || rp.image)} alt="" loading="lazy" />
+                    ) : (
+                      <div className={`related-card__ph placeholder--${rp.style || 'apertura'}`} aria-hidden="true">
+                        {rel.name.slice(0, 1)}
+                      </div>
+                    )}
+                    <div className="related-card__body">
+                      <span className="related-card__page">p. {rel.page} · {rel.dates}</span>
+                      <strong>{rel.name}</strong>
+                      <span className="related-card__reason">{reason}</span>
+                    </div>
+                  </Link>
+                )
+              })}
+            </div>
+          </section>
+        )}
+
         {chapter.links?.length > 0 && (
           <section className="dossier-section">
             <h2>Enlaces</h2>

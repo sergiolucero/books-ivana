@@ -18,6 +18,7 @@ export default function Home() {
         <div className="hero__actions">
           <Link className="button" to="/apertura">Comenzar por la apertura</Link>
           <Link className="button button--ghost" to="/timeline">Ver cronología</Link>
+          <Link className="button button--ghost" to="/mapa">Explorar mapa</Link>
         </div>
       </section>
 
