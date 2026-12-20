@@ -105,29 +105,37 @@ export default function FilmmakerPage() {
               <a href={chapter.wikipedia.url} target="_blank" rel="noreferrer">
                 Wikipedia ({chapter.wikipedia.lang}) ↗
               </a>
-              {chapter.imdb && (
-                <a href={chapter.imdb} target="_blank" rel="noreferrer">
-                  IMDb ↗
-                </a>
-              )}
             </div>
           </section>
         )}
 
-        {chapter.filmography?.length > 0 && (
+        {(chapter.filmography?.length > 0 || chapter.imdb) && (
           <section className="dossier-section">
-            <h2>Filmografía</h2>
-            <ul className="filmography">
-              {chapter.filmography.map((f, i) => (
-                <li key={i}>
-                  <span className="filmography__year">{f.year}</span>
-                  <span className="filmography__title">
-                    {f.title}
-                    {f.note && <em> — {f.note}</em>}
-                  </span>
-                </li>
-              ))}
-            </ul>
+            <div className="section-title-row">
+              <h2>Filmografía</h2>
+              {chapter.imdb && (
+                <div className="external-links">
+                  <a href={chapter.imdb} target="_blank" rel="noreferrer">
+                    IMDb ↗
+                  </a>
+                </div>
+              )}
+            </div>
+            {chapter.filmography?.length > 0 ? (
+              <ul className="filmography">
+                {chapter.filmography.map((f, i) => (
+                  <li key={i}>
+                    <span className="filmography__year">{f.year}</span>
+                    <span className="filmography__title">
+                      {f.title}
+                      {f.note && <em> — {f.note}</em>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="filmography__empty">Filmografía pendiente de completar.</p>
+            )}
           </section>
         )}
 

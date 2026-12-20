@@ -571,6 +571,24 @@ main {
   margin-bottom: 0.8rem;
 }
 
+.section-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.section-title-row h2 { margin: 0; }
+
+.filmography__empty {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--graphite);
+  margin: 0;
+}
+
 .wiki-extract {
   font-size: 1.02rem;
   color: var(--ink-soft);
