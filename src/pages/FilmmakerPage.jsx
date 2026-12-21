@@ -5,6 +5,7 @@ import { asset } from '../assets.js'
 import PlateViewer from '../components/PlateViewer.jsx'
 import ScreeningRoom from '../components/ScreeningRoom.jsx'
 import AudioSection from '../components/AudioSection.jsx'
+import { deathLabel } from '../dates.js'
 
 const PLACEHOLDER_NAMES = {
   cyrillic: 'Лариса Шепитько',
@@ -56,7 +57,7 @@ export default function FilmmakerPage() {
             <span className="placeholder__name">
               {PLACEHOLDER_NAMES[style] || chapter.name}
             </span>
-            <span className="placeholder__dates">{chapter.dates}</span>
+            <span className="placeholder__dates">{deathLabel(chapter)}</span>
             <span className="placeholder__note">esquela pendiente</span>
             <span className="placeholder__rule" />
           </div>
@@ -64,7 +65,7 @@ export default function FilmmakerPage() {
 
         <div className="plate-meta">
           <p className="plate-caption">
-            p. {chapter.page} · {chapter.dates}
+            p. {chapter.page} · {deathLabel(chapter)}
             {ready ? ` · ${plate.caption || 'Esquela del libro'}` : ' · esquela pendiente de fotografía'}
           </p>
 
@@ -95,7 +96,7 @@ export default function FilmmakerPage() {
           {chapter.country ? ` · ${chapter.country}` : ''}
         </p>
         <h1>{chapter.name}</h1>
-        <p className="dossier__dates">{chapter.dates}</p>
+        <p className="dossier__dates">{deathLabel(chapter)}</p>
         <p className="dossier__summary">{chapter.summary}</p>
 
         {chapter.wikipedia && (
@@ -163,7 +164,7 @@ export default function FilmmakerPage() {
                       </div>
                     )}
                     <div className="related-card__body">
-                      <span className="related-card__page">p. {rel.page} · {rel.dates}</span>
+                      <span className="related-card__page">p. {rel.page} · {deathLabel(rel)}</span>
                       <strong>{rel.name}</strong>
                       <span className="related-card__reason">{reason}</span>
                     </div>

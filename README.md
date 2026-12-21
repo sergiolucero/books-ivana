@@ -42,7 +42,7 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 - **Portada (`/`)**: índice de las 11 entradas (págs. 11–157) en tarjetas polaroid, con efecto de revelado al pasar el cursor.
 - **Apertura (`/apertura`)**: nota editorial, instrucciones de uso y tira con las seis esquelas ya procesadas.
 - **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, breve nota de Wikipedia con enlaces a Wikipedia e IMDb, filmografía, sala de proyección con extractos de YouTube (carga diferida) y navegación por página anterior/siguiente.
-- **Cronología (`/timeline`)**: orden cronológico por año de nacimiento, respetando las marcas tipográficas del libro (`1841–“1890”`, `1926–¿?`).
+- **Cronología (`/timeline`)**: orden cronológico por año de muerte; cada autor figura sólo con su año de muerte, respetando las marcas tipográficas del libro (`“1890”`, `¿?`).
 - **Mapa (`/mapa`)**: mapa mundial interactivo (SVG con datos Natural Earth) con nacimientos, muertes, exilios y rodajes; los puntos llevan el número de página y enlazan a cada esquela.
 - **Esquelas relacionadas**: cada ficha sugiere otros capítulos del libro con una breve razón editorial del vínculo.
 - **Subir fotos (`/subir`)**: formulario para subir fotografías de páginas del libro; requiere el servidor Node incluido, que expone `POST /api/upload` y guarda los archivos en `source-images/`.

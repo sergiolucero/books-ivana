@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import chapters from '../data/chapters.json'
 import { WORLD_LAND_PATH } from '../data/worldLand.js'
 import { asset } from '../assets.js'
+import { deathLabel } from '../dates.js'
 
 const W = 1000
 const H = 520
@@ -125,7 +126,7 @@ export default function MapView() {
         <aside className="map-aside" aria-label="Lugares y esquelas">
           {selected ? (
             <div className="map-detail">
-              <p className="eyebrow">p. {selected.chapter.page} · {selected.chapter.dates}</p>
+              <p className="eyebrow">p. {selected.chapter.page} · {deathLabel(selected.chapter)}</p>
               <h2>{selected.chapter.name}</h2>
               <p className="map-detail__place">{selected.label}</p>
               <Link className="button" to={`/chapter/${selected.chapter.id}`}>

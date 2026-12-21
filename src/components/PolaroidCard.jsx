@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { asset } from '../assets.js'
+import { deathLabel } from '../dates.js'
 
 const PLACEHOLDER_NAMES = {
   apertura: 'Apertura',
@@ -34,7 +35,7 @@ export default function PolaroidCard({ chapter, index = 0 }) {
               <span className="placeholder__name">
                 {PLACEHOLDER_NAMES[style] || chapter.name}
               </span>
-              <span className="placeholder__dates">{chapter.dates}</span>
+              <span className="placeholder__dates">{deathLabel(chapter)}</span>
               <span className="placeholder__note">esquela pendiente</span>
               <span className="placeholder__rule" />
             </div>
@@ -42,7 +43,7 @@ export default function PolaroidCard({ chapter, index = 0 }) {
         </div>
         <div className="polaroid__caption">
           <span className="polaroid__name">{chapter.name}</span>
-          <span className="polaroid__dates">{chapter.dates}</span>
+          <span className="polaroid__dates">{deathLabel(chapter)}</span>
         </div>
       </div>
     </Link>

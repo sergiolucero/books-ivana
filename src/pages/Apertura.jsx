@@ -42,8 +42,8 @@ export default function Apertura() {
               el texto es legible.
             </li>
             <li>
-              Las fichas de <em>Cronología</em> ordenan las vidas y las fechas tal como aparecen
-              impresas en el libro (<code>“1890”</code>, <code>¿?</code>).
+              Las fichas de <em>Cronología</em> ordenan a los autores por su año de muerte,
+              conservando las marcas del libro (<code>“1890”</code>, <code>¿?</code>).
             </li>
             <li>
               Las esquelas aún no fotografiadas se muestran como marcadores tipográficos,
