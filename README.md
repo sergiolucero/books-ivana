@@ -45,6 +45,7 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 - **Cronología (`/timeline`)**: orden cronológico por año de nacimiento, respetando las marcas tipográficas del libro (`1841–“1890”`, `1926–¿?`).
 - **Mapa (`/mapa`)**: mapa mundial interactivo (SVG con datos Natural Earth) con nacimientos, muertes, exilios y rodajes; los puntos llevan el número de página y enlazan a cada esquela.
 - **Esquelas relacionadas**: cada ficha sugiere otros capítulos del libro con una breve razón editorial del vínculo.
+- **Subir fotos (`/subir`)**: formulario para subir fotografías de páginas del libro; requiere el servidor Node incluido, que expone `POST /api/upload` y guarda los archivos en `source-images/`.
 - **Marcadores tipográficos** para las esquelas pendientes: Apertura, Larisa Shepitko, Jean Epstein, Jocelyne Saab y Sumiko Haneda.
 - **Accesibilidad**: HTML semántico, textos alternativos por placa, foco visible, `prefers-reduced-motion` y transcripciones con `lang`/`dir`.
 
@@ -60,6 +61,27 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 | 121 | Chantal Akerman | `chantal-akerman` | Lista — identificación del collage pendiente de confirmar |
 
 Las seis placas están en `public/images/plaques/` (1000×1333) con miniaturas en `plaques/thumbs/` (400×533). La hoja de contacto para revisión está en [`docs/plates-contact-sheet.jpg`](docs/plates-contact-sheet.jpg).
+
+## Subida de fotografías (endpoint)
+
+El servidor Node (`server/index.js`, Express) sirve la app y expone un endpoint de subida:
+
+```bash
+# En la app: http://localhost:5173/#/subir
+# O por curl (campo "photos", hasta 20 imágenes de 30 MB):
+curl -X POST http://localhost:5173/api/upload \
+  -F "photos=@ruta/a/pagina1.jpg" \
+  -F "photos=@ruta/a/pagina2.jpg"
+
+# Salud del servicio:
+curl http://localhost:5173/api/health
+```
+
+- Las fotos se guardan en `source-images/` con nombre UUID y se devuelve su ruta.
+- Formatos admitidos: JPEG, PNG, WebP, HEIC/HEIF y TIFF.
+- Opcional: definir `UPLOAD_TOKEN=...` antes de iniciar el servidor para exigir la cabecera `x-upload-token` (o el campo «Token» del formulario).
+- En producción con backend (`npm run build && npm run serve` o DigitalOcean) el endpoint sigue disponible; en GitHub Pages (estático puro) no hay backend de subida.
+- Tras subir, añadir cada archivo a `PLATES` en `scripts/process-plates.py` y ejecutar el pipeline (la corrección de perspectiva es manual por ahora).
 
 ## Pipeline de imágenes
 
@@ -77,8 +99,9 @@ Requiere Python 3 con OpenCV y NumPy. Para añadir una esquela nueva: colocar la
 ├── Plan.md                  # Plan editorial, técnico y de diseño
 ├── IVANA.txt                # Notas de la autora
 ├── README.md
-├── start.sh / start.bat     # Scripts de lanzamiento
-├── source-images/           # Fotos originales de las páginas
+├── start.sh / start.bat     # Scripts de lanzamiento (levantan server/index.js)
+├── server/index.js          # Servidor Express: app + POST /api/upload
+├── source-images/           # Fotos originales y fotos subidas
 ├── scripts/process-plates.py
 ├── docs/plates-contact-sheet.jpg
 ├── public/images/plaques/   # Placas procesadas + thumbs/
@@ -86,7 +109,7 @@ Requiere Python 3 con OpenCV y NumPy. Para añadir una esquela nueva: colocar la
     ├── data/chapters.json   # 11 capítulos: metadatos, placas, transcripciones
     ├── data/worldLand.js    # Silueta mundial (Natural Earth 110m, dominio público)
     ├── components/          # NavHeader, PolaroidCard, PlateViewer, ScreeningRoom
-    ├── pages/               # Home, Apertura, FilmmakerPage, TimelineView, MapView
+    ├── pages/               # Home, Apertura, FilmmakerPage, TimelineView, MapView, UploadPage
     ├── App.jsx, main.jsx, index.css, assets.js
 ```
 

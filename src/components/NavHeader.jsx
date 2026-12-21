@@ -16,6 +16,7 @@ export default function NavHeader() {
           <NavLink to="/apertura">Apertura</NavLink>
           <NavLink to="/timeline">Cronología</NavLink>
           <NavLink to="/mapa">Mapa</NavLink>
+          <NavLink to="/subir">Subir fotos</NavLink>
         </nav>
       </div>
       <nav className="page-bar" aria-label="Índice por páginas">

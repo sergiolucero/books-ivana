@@ -16,7 +16,7 @@ if [ ! -d node_modules ]; then
 fi
 
 if [ "${NO_OPEN:-0}" = "1" ]; then
-  exec npm run dev -- --host
+  exec node server/index.js --dev
 else
-  exec npm run dev -- --host --open
+  exec node server/index.js --dev --open
 fi

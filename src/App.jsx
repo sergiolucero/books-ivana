@@ -5,6 +5,7 @@ import Apertura from './pages/Apertura.jsx'
 import FilmmakerPage from './pages/FilmmakerPage.jsx'
 import TimelineView from './pages/TimelineView.jsx'
 import MapView from './pages/MapView.jsx'
+import UploadPage from './pages/UploadPage.jsx'
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
           <Route path="/chapter/:slug" element={<FilmmakerPage />} />
           <Route path="/timeline" element={<TimelineView />} />
           <Route path="/mapa" element={<MapView />} />
+          <Route path="/subir" element={<UploadPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
