@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { asset } from '../assets.js'
 import { deathLabel } from '../dates.js'
 
-const PLACEHOLDER_NAMES = {
+export const PLACEHOLDER_NAMES = {
   apertura: 'Apertura',
   cyrillic: 'Лариса Шепитько',
   didone: 'Jean Epstein',
