@@ -1363,6 +1363,37 @@ main {
 
 .site-footer p { margin: 0 auto; max-width: 720px; }
 
+.site-footer__credits {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  max-width: 720px;
+  margin: 0 auto 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dotted var(--rule);
+}
+
+.site-footer__reader {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+}
+
+.site-footer__credit-line {
+  font-family: var(--serif);
+  font-size: 0.98rem;
+  line-height: 1.4;
+  color: var(--ink);
+  text-align: left;
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .site-footer__credits { flex-direction: column; }
+  .site-footer__credit-line { text-align: center; }
+}
+
 .not-found { padding: 5rem 0; text-align: center; }
 
 /* ---------- Responsive ---------- */

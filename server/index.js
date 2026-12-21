@@ -55,6 +55,22 @@ const app = express()
 app.disable('x-powered-by')
 app.use(express.json({ limit: '1mb' }))
 
+const CREDITS_TEXT = 'hecho con cariño por Sergio Lucero para Ivana, con mucha ayuda de sus asistentes Gemini y 3.14149265'
+
+app.get('/api/credits', (req, res) => {
+  if (req.query.format === 'text') {
+    return res.type('text/plain; charset=utf-8').send(CREDITS_TEXT)
+  }
+  res.json({
+    ok: true,
+    credits: CREDITS_TEXT,
+    author: 'Sergio Lucero',
+    for: 'Ivana',
+    assistants: ['Gemini', '3.14149265'],
+    illustration: '/images/credits-reader.svg',
+  })
+})
+
 app.get('/api/health', (req, res) => {
   res.json({ ok: true, uploadDir: 'source-images', tokenRequired: Boolean(UPLOAD_TOKEN) })
 })

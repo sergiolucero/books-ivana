@@ -83,6 +83,19 @@ curl http://localhost:5173/api/health
 - En producción con backend (`npm run build && npm run serve` o DigitalOcean) el endpoint sigue disponible; en GitHub Pages (estático puro) no hay backend de subida.
 - Tras subir, añadir cada archivo a `PLATES` en `scripts/process-plates.py` y ejecutar el pipeline (la corrección de perspectiva es manual por ahora).
 
+## Créditos (endpoint e ilustración)
+
+- `GET /api/credits` devuelve el texto de créditos en JSON; con `?format=text` responde texto plano.
+- La ilustración del lector matemático con goatee está en `public/images/credits-reader.svg` y aparece en el pie de página.
+
+```json
+{
+  "ok": true,
+  "credits": "hecho con cariño por Sergio Lucero para Ivana, con mucha ayuda de sus asistentes Gemini y 3.14149265",
+  "illustration": "/images/credits-reader.svg"
+}
+```
+
 ## Pipeline de imágenes
 
 Los originales fotografiados viven en `source-images/` (fuera de `public/`). El script `scripts/process-plates.py` corrige la perspectiva de cada página, elimina sombras, aplica un duotono de archivo (`#1a1714` → `#f4f1ea`) y exporta las placas web.
