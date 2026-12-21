@@ -2,6 +2,7 @@ import { Link, NavLink } from 'react-router-dom'
 import chapters from '../data/chapters.json'
 
 const sorted = [...chapters].sort((a, b) => a.page - b.page)
+const STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === '1'
 
 export default function NavHeader() {
   return (
@@ -16,7 +17,7 @@ export default function NavHeader() {
           <NavLink to="/apertura">Apertura</NavLink>
           <NavLink to="/timeline">Cronología</NavLink>
           <NavLink to="/mapa">Mapa</NavLink>
-          <NavLink to="/subir">Subir fotos</NavLink>
+          {!STATIC_DEMO && <NavLink to="/subir">Subir fotos</NavLink>}
         </nav>
       </div>
       <nav className="page-bar" aria-label="Índice por páginas">

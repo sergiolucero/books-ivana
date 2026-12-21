@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
 const API_URL = `${(import.meta.env.BASE_URL || '/').replace(/\/$/, '')}/api/upload`
+const STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === '1'
 
 function formatSize(bytes) {
   if (bytes < 1024) return `${bytes} B`
@@ -55,6 +56,12 @@ export default function UploadPage() {
         <code>scripts/process-plates.py</code> para generar su placa web.
       </p>
 
+      {STATIC_DEMO ? (
+        <p className="upload-static-note">
+          Esta es la copia estática de GitHub Pages: la subida de fotografías necesita el servidor Node
+          (DigitalOcean / local). El resto de la app —lectura, audio, mapa y cronología— funciona con normalidad.
+        </p>
+      ) : (
       <form className="upload-form" onSubmit={onSubmit}>
         <label className="upload-drop">
           <span className="upload-drop__title">Elegir fotografías</span>
@@ -101,6 +108,7 @@ export default function UploadPage() {
           <span className="upload-note">POST <code>/api/upload</code> · campo <code>photos</code></span>
         </div>
       </form>
+      )}
 
       {error && <p className="upload-error" role="alert">{error}</p>}
 
@@ -124,10 +132,12 @@ export default function UploadPage() {
         </div>
       )}
 
-      <p className="upload-static-note">
-        Nota: este endpoint requiere el servidor Node (<code>npm run dev</code> o <code>npm run preview</code>).
-        En un despliegue puramente estático (GitHub Pages) no hay backend de subida.
-      </p>
+      {!STATIC_DEMO && (
+        <p className="upload-static-note">
+          Nota: este endpoint requiere el servidor Node (<code>npm run dev</code> o <code>npm run preview</code>).
+          En un despliegue puramente estático (GitHub Pages) no hay backend de subida.
+        </p>
+      )}
 
       <p className="dossier__back"><Link to="/">← Volver al índice</Link></p>
     </div>

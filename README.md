@@ -93,6 +93,11 @@ Cada ficha incluye una sección **La voz** con grabaciones para escuchar a la ci
 
 Los datos viven en `chapters.json` como `audio` (array de pistas con `file` o `youtubeId`, descripción, duración y fuente) y `audioNote`.
 
+## Despliegue
+
+- **DigitalOcean / servidor Node:** `npm run build && npm run serve` sirve `dist/` y expone `/api/upload` y `/api/credits`.
+- **GitHub Pages:** el workflow `.github/workflows/deploy.yml` compila con `VITE_STATIC_DEMO=1` y publica `dist/` en Pages. En esa copia estática se oculta el enlace «Subir fotos» y se desactiva el formulario (no hay backend); el resto de la app funciona completo.
+
 ## Créditos (endpoint e ilustración)
 
 - `GET /api/credits` devuelve el texto de créditos en JSON; con `?format=text` responde texto plano.
