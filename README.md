@@ -96,7 +96,9 @@ Los datos viven en `chapters.json` como `audio` (array de pistas con `file` o `y
 ## Despliegue
 
 - **DigitalOcean / servidor Node:** `npm run build && npm run serve` sirve `dist/` y expone `/api/upload` y `/api/credits`.
-- **GitHub Pages:** el workflow `.github/workflows/deploy.yml` compila con `VITE_STATIC_DEMO=1` y publica `dist/` en Pages. En esa copia estática se oculta el enlace «Subir fotos» y se desactiva el formulario (no hay backend); el resto de la app funciona completo.
+- **GitHub Pages (copia estática):** `npm run deploy:pages` compila con `VITE_STATIC_DEMO=1` y publica `dist/` en la rama `gh-pages` (Pages configurado con Source = rama `gh-pages`, carpeta `/`). En esa copia se oculta «Subir fotos» y se desactiva el formulario (no hay backend); el resto de la app funciona completo.
+  - URL: https://sergiolucero.github.io/books-ivana/
+  - Tras cambios en `main`, ejecutar `npm run deploy:pages` para actualizar Pages.
 
 ## Créditos (endpoint e ilustración)
 
