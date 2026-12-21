@@ -84,6 +84,18 @@
         "id": "chantal-akerman",
         "reason": "Escritura, poesía e intimidad como materia cinematográfica."
       }
+    ],
+    "audio": [
+      {
+        "title": "«ایمان بیاوریم به آغاز فصل سرد» — lectura de la autora",
+        "speaker": "Forugh Farrokhzad",
+        "lang": "fa",
+        "description": "La poeta lee su poema «Creemos en el comienzo de la estación fría» en una grabación de 1963. Fragmento de dos minutos; la lectura completa (11:46) está en la fuente.",
+        "file": "/audio/forugh-farrokhzad/iman-biavarim.mp3",
+        "duration": "2:00 (fragmento)",
+        "sourceUrl": "https://archive.org/details/1963-forugh-farrokhzad-iman-biavarim-be-aqaz-fasle-sard",
+        "sourceLabel": "Internet Archive · grabación completa"
+      }
     ]
   },
   {
@@ -166,7 +178,9 @@
         "id": "jocelyne-saab",
         "reason": "Cine político, violencia y exilio; dos obras que cartografían la diáspora."
       }
-    ]
+    ],
+    "audio": [],
+    "audioNote": "No se ha localizado ninguna grabación pública de su voz. Su pensamiento queda en sus películas y en los testimonios de quienes lo conocieron."
   },
   {
     "id": "larisa-shepitko",
@@ -251,6 +265,18 @@
         "id": "jocelyne-saab",
         "reason": "Guerra, memoria y resistencia desde la mirada de una cineasta."
       }
+    ],
+    "audio": [
+      {
+        "title": "Sobre la nueva generación de cineastas (Kinopanorama, 1972)",
+        "speaker": "Larisa Shepitko",
+        "lang": "ru",
+        "description": "Intervención de Shepitko en el programa de televisión soviético Kinopanorama, conservada por Gosteleradiofond.",
+        "youtubeId": "4E9jsmj-1Pg",
+        "duration": "2:27 (video)",
+        "sourceUrl": "https://www.youtube.com/watch?v=4E9jsmj-1Pg",
+        "sourceLabel": "YouTube · Gosteleradiofond"
+      }
     ]
   },
   {
@@ -326,7 +352,9 @@
         "id": "sumiko-haneda",
         "reason": "Documental de observación: trabajo, instituciones y tiempo cotidiano."
       }
-    ]
+    ],
+    "audio": [],
+    "audioNote": "No se ha localizado grabación sonora de su voz. De Gerhard Friedl quedan sus películas y contadas entrevistas escritas."
   },
   {
     "id": "maya-deren",
@@ -424,6 +452,18 @@
         "id": "chantal-akerman",
         "reason": "Ritual, tiempo y experimentación formal; dos radicales del cine de autor."
       }
+    ],
+    "audio": [
+      {
+        "title": "Maya Deren entrevistada",
+        "speaker": "Maya Deren",
+        "lang": "en",
+        "description": "Fragmento de entrevista con la cineasta y teórica del cine experimental, con su voz original.",
+        "youtubeId": "qSpaZOF22Ik",
+        "duration": "1:00 (video)",
+        "sourceUrl": "https://www.youtube.com/watch?v=qSpaZOF22Ik",
+        "sourceLabel": "YouTube"
+      }
     ]
   },
   {
@@ -509,7 +549,9 @@
         "id": "jean-epstein",
         "reason": "Los orígenes del cine francés: invención técnica y primer pensamiento teórico."
       }
-    ]
+    ],
+    "audio": [],
+    "audioNote": "Murió en 1890, antes de la grabación comercial de la voz humana. No existe ningún registro sonoro de Louis Le Prince."
   },
   {
     "id": "jean-epstein",
@@ -587,7 +629,9 @@
         "id": "louis-le-prince",
         "reason": "Los orígenes del cine francés: invención técnica y primer pensamiento teórico."
       }
-    ]
+    ],
+    "audio": [],
+    "audioNote": "No se conserva una entrevista sonora localizada de Jean Epstein. Su pensamiento sobre el cine vive en sus libros y en sus películas."
   },
   {
     "id": "chantal-akerman",
@@ -680,6 +724,18 @@
         "id": "maya-deren",
         "reason": "Ritual, tiempo y experimentación formal; dos radicales del cine de autor."
       }
+    ],
+    "audio": [
+      {
+        "title": "The Films of Chantal Akerman (BAMPFA, 1976)",
+        "speaker": "Chantal Akerman",
+        "lang": "fr / en",
+        "description": "Charla y conversación con Akerman en la Universidad de California, Berkeley, el 29 de noviembre de 1976. Fragmento de 2:30; la grabación completa dura 16:40.",
+        "file": "/audio/chantal-akerman/bampfa-1976.mp3",
+        "duration": "2:30 (fragmento)",
+        "sourceUrl": "https://archive.org/details/bampfa-audio_00158",
+        "sourceLabel": "Internet Archive · BAMPFA (16:40)"
+      }
     ]
   },
   {
@@ -769,6 +825,18 @@
         "id": "sumiko-haneda",
         "reason": "Documental y memoria de mujeres en sociedades marcadas por la guerra y la posguerra."
       }
+    ],
+    "audio": [
+      {
+        "title": "En conversación con Anne Demy-Geroe (IFFA, 2012)",
+        "speaker": "Jocelyne Saab",
+        "lang": "en",
+        "description": "Saab habla de «Utopia in the Making» en el Festival de Cine Iraní de Australia. La conversación completa dura 11:18.",
+        "youtubeId": "8nYhItpWp-k",
+        "duration": "11:18 (video)",
+        "sourceUrl": "https://www.youtube.com/watch?v=8nYhItpWp-k",
+        "sourceLabel": "YouTube · Iranian Film Festival Australia"
+      }
     ]
   },
   {
@@ -833,6 +901,18 @@
       {
         "id": "jocelyne-saab",
         "reason": "Documental y memoria de mujeres en sociedades marcadas por la guerra y la posguerra."
+      }
+    ],
+    "audio": [
+      {
+        "title": "Mesa redonda «Documental: arte y oficio»",
+        "speaker": "Sumiko Haneda",
+        "lang": "ja",
+        "description": "Intervención de Sumiko Haneda junto a otros documentalistas japoneses (Yū Kaneko, Susumu Hani, Kōichi Otsu, Hitomi Kamanaka, Masao Adachi, Takao Takaaki y Nobuhiko Obayashi).",
+        "youtubeId": "Lwj8maPVkDY",
+        "duration": "4:01 (video)",
+        "sourceUrl": "https://www.youtube.com/watch?v=Lwj8maPVkDY",
+        "sourceLabel": "YouTube"
       }
     ]
   }

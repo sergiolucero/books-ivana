@@ -83,6 +83,16 @@ curl http://localhost:5173/api/health
 - En producción con backend (`npm run build && npm run serve` o DigitalOcean) el endpoint sigue disponible; en GitHub Pages (estático puro) no hay backend de subida.
 - Tras subir, añadir cada archivo a `PLATES` en `scripts/process-plates.py` y ejecutar el pipeline (la corrección de perspectiva es manual por ahora).
 
+## Audio: «La voz»
+
+Cada ficha incluye una sección **La voz** con grabaciones para escuchar a la cineasta:
+
+- Reproductor HTML5 local para fragmentos alojados en `public/audio/<slug>/` (Forugh Farrokhzad leyendo su poesía; Chantal Akerman en BAMPFA, 1976).
+- Recurso de voz en video de YouTube (carga diferida al pulsar) para Larisa Shepitko, Maya Deren, Jocelyne Saab y Sumiko Haneda.
+- Nota editorial cuando no existe grabación localizada (Louis Le Prince, Jean Epstein, Jorge Cedrón, Gerhard Friedl).
+
+Los datos viven en `chapters.json` como `audio` (array de pistas con `file` o `youtubeId`, descripción, duración y fuente) y `audioNote`.
+
 ## Créditos (endpoint e ilustración)
 
 - `GET /api/credits` devuelve el texto de créditos en JSON; con `?format=text` responde texto plano.

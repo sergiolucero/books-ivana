@@ -4,6 +4,7 @@ import chapters from '../data/chapters.json'
 import { asset } from '../assets.js'
 import PlateViewer from '../components/PlateViewer.jsx'
 import ScreeningRoom from '../components/ScreeningRoom.jsx'
+import AudioSection from '../components/AudioSection.jsx'
 
 const PLACEHOLDER_NAMES = {
   cyrillic: 'Лариса Шепитько',
@@ -108,6 +109,8 @@ export default function FilmmakerPage() {
             </div>
           </section>
         )}
+
+        <AudioSection chapter={chapter} />
 
         {(chapter.filmography?.length > 0 || chapter.imdb) && (
           <section className="dossier-section">
