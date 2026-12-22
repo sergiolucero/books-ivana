@@ -21,15 +21,15 @@ export default function NavHeader() {
           {!STATIC_DEMO && <NavLink to="/subir">Subir fotos</NavLink>}
         </nav>
       </div>
-      <nav className="page-bar" aria-label="Índice por páginas">
+      <nav className="page-bar" aria-label="Índice por capítulos">
         {sorted.map((c) => (
           <Link
             key={c.id}
             to={c.id === 'apertura' ? '/apertura' : `/chapter/${c.id}`}
             className="page-bar__item"
-            title={c.name}
+            title={`p. ${c.page} — ${c.name}`}
           >
-            {c.page}
+            {c.id === 'apertura' ? 'Apertura' : c.name}
           </Link>
         ))}
       </nav>
