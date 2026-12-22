@@ -145,6 +145,28 @@ export default function FilmmakerPage() {
 
         <ScreeningRoom media={chapter.media} />
 
+        {chapter.relatedFilmmakers?.length > 0 && (
+          <section className="dossier-section related-filmmakers-section">
+            <h2>Cineastas relacionados</h2>
+            <ul className="related-filmmakers">
+              {chapter.relatedFilmmakers.map((filmmaker, i) => (
+                <li key={i} className="related-filmmaker">
+                  <div className="related-filmmaker__head">
+                    <strong>{filmmaker.name}</strong>
+                    <span className="related-filmmaker__film">
+                      {filmmaker.film}
+                      {filmmaker.year ? ` (${filmmaker.year})` : ''}
+                    </span>
+                  </div>
+                  {filmmaker.reason && (
+                    <p className="related-filmmaker__reason">{filmmaker.reason}</p>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {chapter.related?.length > 0 && (
           <section className="dossier-section related-section">
             <h2>Esquelas relacionadas</h2>
