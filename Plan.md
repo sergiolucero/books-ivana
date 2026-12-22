@@ -26,9 +26,9 @@ A minimal, archival web companion for ***Performance mortuoria: Colección de es
 | 71 | Gerhard Friedl | 1967–2009 | `/gerhard-friedl` | Gothic distressed page | ✅ Processed |
 | 77 | Maya Deren | 1917–1961 | `/maya-deren` | Mirrored/ghosted type page | ✅ Processed |
 | 95 | Louis Le Prince | 1841–“1890” | `/louis-le-prince` | Black page, English text | ✅ Processed |
-| 107 | Jean Epstein | 1897–1953 | `/jean-epstein` | — | Missing photo — typographic placeholder |
-| 121 | Chantal Akerman | 1950–2015 | `/chantal-akerman` | Notebook collage + face | ⚠️ Processed, identification to confirm |
-| 133 | Jocelyne Saab | 1948–2019 | `/jocelyne-saab` | — | Missing photo — typographic placeholder |
+| 107 | Jean Epstein | 1897–1953 | `/jean-epstein` | Gravestone engraving | ✅ Processed |
+| 121 | Chantal Akerman | 1950–2015 | `/chantal-akerman` | — | Missing photo — typographic placeholder |
+| 133 | Jocelyne Saab | 1948–2019 | `/jocelyne-saab` | Notebook collage + face | ✅ Processed (confirmed as Saab) |
 | 157 | Sumiko Haneda | 1926–¿? | `/sumiko-haneda` | — | Missing photo — typographic placeholder |
 
 *(Preserve original typographical markers: quotes around `“1890”` for Louis Le Prince and `¿?` for Sumiko Haneda. Keep Spanish chapter titles/UI copy; plates remain in their original languages.)*
@@ -48,7 +48,7 @@ The six source photos (`source-images/*.jpg`, 1338×1929) have been straightened
 | `a9c86a06-…jpg` | `jorge-cedron` | Granite plaque in engraved French capitals: "JORGE CEDRÓN / CINÉASTE ARGENTIN / EXILÉ EN FRANCE / … / MORT À PARIS / LE 1ER JUIN 1980". Matches the existing `chapters.json` stub. | French, engraved caps on speckled stone | Transcription + Spanish translation in the dossier; plate stays unaltered. |
 | `55d40855-…jpg` | `gerhard-friedl` | Black page, white distressed blackletter/fraktur "Gerhard Friedl" (cropped to "erhard Friedl") with stencil numerals "1967 – 2009" at the base. | German name, fraktur + stencil numerals | Highest-contrast plate; good hero for the home grid. |
 | `fe8d78cd-…jpg` | `maya-deren` | Grey page with white outlined, mirrored/experimental lettering of "Maya Deren" and reversed dates (1917–1961), soft focus and grain. | English, reversed display serif | Keep the reversal; annotate in caption that the lettering is mirrored by design. |
-| `f26e4aff-…jpg` | `chantal-akerman` * | Grayscale collage: halftone film-notebook pages with handwritten French notes and numbered scenes, white bands, a fragmented portrait, and chalk-white handwriting ("Je… elle" motif, letter references) on dark panels. | French handwriting, collage/halftone | **Identification to confirm with the author** (French notes + portrait + "Je…elle" suggest Akerman; could alternatively be Jocelyne Saab). |
+| `f26e4aff-…jpg` | `jocelyne-saab` | Grayscale collage: halftone film-notebook pages with handwritten French notes and numbered scenes, white bands, a fragmented portrait, and chalk-white handwriting ("Je… elle" motif, letter references) on dark panels. | French handwriting, collage/halftone | Initially filed under Akerman; reassigned to Jocelyne Saab per the author/user. |
 
 ### 3.2 Processing pipeline (already implemented)
 
@@ -80,7 +80,7 @@ Each plate needs descriptive alt text in Spanish, e.g.:
 - `jorge-cedron`: "Placa de granito con inscripción francesa: Jorge Cedrón, cineasta argentino, muerto en París el 1 de junio de 1980."
 - `gerhard-friedl`: "Página negra con el nombre Gerhard Friedl en letra gótica desgastada y las fechas 1967–2009."
 - `maya-deren`: "Página gris con el nombre Maya Deren y sus fechas en tipografía especular."
-- `chantal-akerman`: "Collage en blanco y negro de cuadernos de rodaje manuscritos, bandas blancas y un rostro fragmentado."
+- `jocelyne-saab`: "Collage en blanco y negro de cuadernos de rodaje manuscritos, bandas blancas y un rostro fragmentado."
 
 ---
 
@@ -179,7 +179,7 @@ Chapter-specific notes recorded from the plates:
 - `jorge-cedron`: French plaque transcription as above.
 - `gerhard-friedl`: dates `1967–2009`; fraktur name plate.
 - `maya-deren`: dates `1917–1961`; note mirrored lettering.
-- `chantal-akerman`: confirm before publishing caption/translation.
+- `jocelyne-saab`: collage reassigned from Akerman; caption/translation published.
 - `sumiko-haneda`: dates must render as `1926–¿?`.
 
 ---

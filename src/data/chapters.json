@@ -7,10 +7,13 @@
     "dates": "—",
     "country": "Chile",
     "plate": {
-      "status": "placeholder",
-      "style": "apertura",
+      "status": "ready",
+      "image": "/images/plaques/apertura.jpg",
+      "thumb": "/images/plaques/thumbs/apertura.jpg",
       "language": "es",
-      "alt": "Marcador tipográfico de la apertura del libro."
+      "alt": "Portada del libro «Performance mortuoria»: el título y el nombre de Ivana Peric Maluk sobre una polaroid vacía, con el sello de Pólvora Editorial al pie.",
+      "originalText": "Performance mortuoria / Colección de esquelas cinematográficas / Ivana Peric Maluk / POLAROID® / PÓLVORA EDITORIAL",
+      "caption": "Portada del libro (Pólvora Editorial)."
     },
     "summary": "Nota inicial del libro: el encuadre de la performance mortuoria, la lógica de la esquela y las reglas de este compañero de lectura.",
     "filmography": [],
@@ -96,6 +99,20 @@
         "sourceUrl": "https://archive.org/details/1963-forugh-farrokhzad-iman-biavarim-be-aqaz-fasle-sard",
         "sourceLabel": "Internet Archive · grabación completa"
       }
+    ],
+    "relatedFilmmakers": [
+      {
+        "name": "Abbas Kiarostami",
+        "film": "El viento nos llevará",
+        "year": 1999,
+        "reason": "El título y el aliento de esta película provienen de un poema de Forugh: el paisaje se vuelve elegía."
+      },
+      {
+        "name": "Mohsen Makhmalbaf",
+        "film": "Un momento de inocencia",
+        "year": 1996,
+        "reason": "Cine poético iraní: memoria, infancia y verdad puesta en escena."
+      }
     ]
   },
   {
@@ -180,7 +197,21 @@
       }
     ],
     "audio": [],
-    "audioNote": "No se ha localizado ninguna grabación pública de su voz. Su pensamiento queda en sus películas y en los testimonios de quienes lo conocieron."
+    "audioNote": "No se ha localizado ninguna grabación pública de su voz. Su pensamiento queda en sus películas y en los testimonios de quienes lo conocieron.",
+    "relatedFilmmakers": [
+      {
+        "name": "Fernando Solanas",
+        "film": "La hora de los hornos",
+        "year": 1968,
+        "reason": "Cine militante y memoria política del Cono Sur."
+      },
+      {
+        "name": "Raymundo Gleyzer",
+        "film": "Los traidores",
+        "year": 1973,
+        "reason": "Clandestinidad y cine de resistencia argentino; ambos pagaron un precio por su obra."
+      }
+    ]
   },
   {
     "id": "larisa-shepitko",
@@ -277,6 +308,20 @@
         "sourceUrl": "https://www.youtube.com/watch?v=4E9jsmj-1Pg",
         "sourceLabel": "YouTube · Gosteleradiofond"
       }
+    ],
+    "relatedFilmmakers": [
+      {
+        "name": "Andrei Tarkovsky",
+        "film": "El espejo",
+        "year": 1975,
+        "reason": "Espiritualidad, paisaje y memoria en el cine soviético."
+      },
+      {
+        "name": "Elem Klimov",
+        "film": "Masacre: ven y mira",
+        "year": 1985,
+        "reason": "El horror de la guerra desde el rostro humano; Klimov fue su compañero y continuó su memoria."
+      }
     ]
   },
   {
@@ -354,7 +399,21 @@
       }
     ],
     "audio": [],
-    "audioNote": "No se ha localizado grabación sonora de su voz. De Gerhard Friedl quedan sus películas y contadas entrevistas escritas."
+    "audioNote": "No se ha localizado grabación sonora de su voz. De Gerhard Friedl quedan sus películas y contadas entrevistas escritas.",
+    "relatedFilmmakers": [
+      {
+        "name": "Ulrich Seidl",
+        "film": "Animales domésticos",
+        "year": 2001,
+        "reason": "Observación seca de la institución y el cuerpo en el documental austríaco."
+      },
+      {
+        "name": "Nikolaus Geyrhalter",
+        "film": "Nuestro pan de cada día",
+        "year": 2005,
+        "reason": "El trabajo y sus rituales filmados con precisión conceptual."
+      }
+    ]
   },
   {
     "id": "maya-deren",
@@ -464,6 +523,26 @@
         "sourceUrl": "https://www.youtube.com/watch?v=qSpaZOF22Ik",
         "sourceLabel": "YouTube"
       }
+    ],
+    "relatedFilmmakers": [
+      {
+        "name": "Jean Cocteau",
+        "film": "La sangre de un poeta",
+        "year": 1930,
+        "reason": "Ritual, espejos y trance en el cine experimental."
+      },
+      {
+        "name": "Germaine Dulac",
+        "film": "La concha y el reverendo",
+        "year": 1928,
+        "reason": "Impresión onírica y coreografía visual en la vanguardia francesa."
+      },
+      {
+        "name": "Kenneth Anger",
+        "film": "Fireworks",
+        "year": 1947,
+        "reason": "Danza, deseo y ceremonial en el cine underground."
+      }
     ]
   },
   {
@@ -551,7 +630,27 @@
       }
     ],
     "audio": [],
-    "audioNote": "Murió en 1890, antes de la grabación comercial de la voz humana. No existe ningún registro sonoro de Louis Le Prince."
+    "audioNote": "Murió en 1890, antes de la grabación comercial de la voz humana. No existe ningún registro sonoro de Louis Le Prince.",
+    "relatedFilmmakers": [
+      {
+        "name": "Hermanos Lumière",
+        "film": "La salida de la fábrica",
+        "year": 1895,
+        "reason": "Del registro pionero del movimiento al nacimiento de la proyección pública."
+      },
+      {
+        "name": "Eadweard Muybridge",
+        "film": "Caballo en movimiento",
+        "year": 1878,
+        "reason": "La descomposición del movimiento como antecedente inmediato del cine."
+      },
+      {
+        "name": "Georges Méliès",
+        "film": "Viaje a la luna",
+        "year": 1902,
+        "reason": "Del invento técnico a la fantasía cinematográfica."
+      }
+    ]
   },
   {
     "id": "jean-epstein",
@@ -567,10 +666,14 @@
       2.3522
     ],
     "plate": {
-      "status": "placeholder",
-      "style": "didone",
+      "status": "ready",
+      "image": "/images/plaques/jean-epstein.jpg",
+      "thumb": "/images/plaques/thumbs/jean-epstein.jpg",
       "language": "fr",
-      "alt": "Marcador tipográfico con el nombre Jean Epstein en letra didona y las fechas 1897–1953."
+      "alt": "Grabado sobre piedra oscura y granulada: el apellido EPSTEIN en letras capitales desgastadas, con MALHERBE y líneas de nombres y fechas parcialmente ilegibles.",
+      "originalText": "EPSTEIN / […] / MALHERBE / […] / […]RIE ANDR[…]",
+      "translation": "Inscripción grabada en piedra: «EPSTEIN» y «MALHERBE», con nombres y fechas parcialmente ilegibles por el grano de la fotografía.",
+      "caption": "Grabado de la esquela de Jean Epstein, fotografiado en el libro."
     },
     "summary": "Teórico y realizador del cine francés; exploró el primer plano, el litoral y lo fantástico.",
     "filmography": [
@@ -631,7 +734,27 @@
       }
     ],
     "audio": [],
-    "audioNote": "No se conserva una entrevista sonora localizada de Jean Epstein. Su pensamiento sobre el cine vive en sus libros y en sus películas."
+    "audioNote": "No se conserva una entrevista sonora localizada de Jean Epstein. Su pensamiento sobre el cine vive en sus libros y en sus películas.",
+    "relatedFilmmakers": [
+      {
+        "name": "Abel Gance",
+        "film": "Napoleón",
+        "year": 1927,
+        "reason": "Impresionismo francés y ambición formal: el cine como música de la imagen."
+      },
+      {
+        "name": "Germaine Dulac",
+        "film": "La concha y el reverendo",
+        "year": 1928,
+        "reason": "Teoría y práctica de la vanguardia francesa."
+      },
+      {
+        "name": "Carl Theodor Dreyer",
+        "film": "La pasión de Juana de Arco",
+        "year": 1928,
+        "reason": "El primer plano como paisaje espiritual."
+      }
+    ]
   },
   {
     "id": "chantal-akerman",
@@ -647,14 +770,10 @@
       2.3522
     ],
     "plate": {
-      "status": "ready",
-      "image": "/images/plaques/chantal-akerman.jpg",
-      "thumb": "/images/plaques/thumbs/chantal-akerman.jpg",
+      "status": "placeholder",
+      "style": "grotesk",
       "language": "fr",
-      "alt": "Collage en blanco y negro de cuadernos de rodaje manuscritos en francés, bandas blancas y un rostro fragmentado.",
-      "originalText": "« […] lettre avec […] » / « […] elle […] »",
-      "translation": "Notas manuscritas en francés, numeradas por escenas, y un rostro fragmentado entre bandas blancas.",
-      "caption": "Identificación del collage pendiente de confirmar con la autora."
+      "alt": "Marcador tipográfico con el nombre Chantal Akerman y las fechas 1950–2015."
     },
     "summary": "Cineasta belga afincada en París. El tiempo cotidiano, la intimidad y el desplazamiento estructuran su obra.",
     "filmography": [
@@ -736,6 +855,26 @@
         "sourceUrl": "https://archive.org/details/bampfa-audio_00158",
         "sourceLabel": "Internet Archive · BAMPFA (16:40)"
       }
+    ],
+    "relatedFilmmakers": [
+      {
+        "name": "Agnès Varda",
+        "film": "Cléo de 5 a 7",
+        "year": 1962,
+        "reason": "Tiempo femenino, intimidad y deriva urbana."
+      },
+      {
+        "name": "Tsai Ming-liang",
+        "film": "Vive L'Amour",
+        "year": 1994,
+        "reason": "Soledad, tiempo muerto y espacios habitados."
+      },
+      {
+        "name": "Kelly Reichardt",
+        "film": "Wendy y Lucy",
+        "year": 2008,
+        "reason": "Precariedad y desplazamiento con una economía formal afín."
+      }
     ]
   },
   {
@@ -752,10 +891,14 @@
       35.5018
     ],
     "plate": {
-      "status": "placeholder",
-      "style": "arabic",
+      "status": "ready",
+      "image": "/images/plaques/jocelyne-saab.jpg",
+      "thumb": "/images/plaques/thumbs/jocelyne-saab.jpg",
       "language": "fr",
-      "alt": "Marcador tipográfico con el nombre Jocelyne Saab y las fechas 1948–2019."
+      "alt": "Collage en blanco y negro de cuadernos de rodaje manuscritos en francés, bandas blancas y un rostro fragmentado (esquela de Jocelyne Saab).",
+      "originalText": "« […] lettre avec […] » / « […] elle […] »",
+      "translation": "Notas manuscritas en francés, numeradas por escenas, y un rostro fragmentado entre bandas blancas.",
+      "caption": "Collage de cuadernos de rodaje manuscritos y rostro fragmentado."
     },
     "summary": "Cineasta y fotógrafa libanesa; su obra documenta Beirut, la guerra civil y las diásporas.",
     "filmography": [
@@ -837,6 +980,26 @@
         "sourceUrl": "https://www.youtube.com/watch?v=8nYhItpWp-k",
         "sourceLabel": "YouTube · Iranian Film Festival Australia"
       }
+    ],
+    "relatedFilmmakers": [
+      {
+        "name": "Chris Marker",
+        "film": "Sans soleil",
+        "year": 1983,
+        "reason": "Ensayo fílmico, memoria y cartografías del exilio."
+      },
+      {
+        "name": "Omar Amiralay",
+        "film": "La vida cotidiana en un campo sirio",
+        "year": 1974,
+        "reason": "Documental político árabe y mirada sobre la vida en los márgenes."
+      },
+      {
+        "name": "Mai Masri",
+        "film": "Hijos de Shatila",
+        "year": 1998,
+        "reason": "Memoria palestina y cine documental de mujeres."
+      }
     ]
   },
   {
@@ -913,6 +1076,20 @@
         "duration": "4:01 (video)",
         "sourceUrl": "https://www.youtube.com/watch?v=Lwj8maPVkDY",
         "sourceLabel": "YouTube"
+      }
+    ],
+    "relatedFilmmakers": [
+      {
+        "name": "Kazuo Hara",
+        "film": "El ejército desnudo del emperador avanza",
+        "year": 1987,
+        "reason": "Documental de observación y confrontación con la memoria de la guerra."
+      },
+      {
+        "name": "Naomi Kawase",
+        "film": "Suzaku",
+        "year": 1997,
+        "reason": "Tiempo cotidiano, comunidad y herencia del documental japonés."
       }
     ]
   }

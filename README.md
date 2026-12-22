@@ -40,27 +40,30 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 ## Qué incluye
 
 - **Portada (`/`)**: índice de las 11 entradas (págs. 11–157) en tarjetas polaroid, con efecto de revelado al pasar el cursor.
-- **Apertura (`/apertura`)**: nota editorial, instrucciones de uso y tira con las seis esquelas ya procesadas.
+- **Apertura (`/apertura`)**: nota editorial, instrucciones de uso y tira con las ocho esquelas ya procesadas.
 - **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, breve nota de Wikipedia con enlaces a Wikipedia e IMDb, filmografía, sala de proyección con extractos de YouTube (carga diferida) y navegación por página anterior/siguiente.
 - **Cronología (`/timeline`)**: orden cronológico por año de muerte; cada autor figura sólo con su año de muerte, respetando las marcas tipográficas del libro (`“1890”`, `¿?`).
 - **Mapa (`/mapa`)**: mapa mundial interactivo (SVG con datos Natural Earth) con nacimientos, muertes, exilios y rodajes; los puntos llevan el número de página y enlazan a cada esquela.
+- **Cineastas relacionados**: cada ficha propone realizadores afines y una película de referencia (p. ej. Abbas Kiarostami, *El viento nos llevará*, 1999, para Forugh Farrokhzad).
 - **Esquelas relacionadas**: cada ficha sugiere otros capítulos del libro con una breve razón editorial del vínculo.
 - **Subir fotos (`/subir`)**: formulario para subir fotografías de páginas del libro; requiere el servidor Node incluido, que expone `POST /api/upload` y guarda los archivos en `source-images/`.
-- **Marcadores tipográficos** para las esquelas pendientes: Apertura, Larisa Shepitko, Jean Epstein, Jocelyne Saab y Sumiko Haneda.
+- **Marcadores tipográficos** para las esquelas pendientes: Chantal Akerman, Larisa Shepitko y Sumiko Haneda.
 - **Accesibilidad**: HTML semántico, textos alternativos por placa, foco visible, `prefers-reduced-motion` y transcripciones con `lang`/`dir`.
 
 ### Esquelas procesadas
 
 | Página | Cineasta | Slug | Estado |
 | :--- | :--- | :--- | :--- |
+| 11 | Apertura (portada del libro) | `apertura` | Lista |
 | 19 | Forugh Farrokhzad | `forugh-farrokhzad` | Lista |
 | 39 | Jorge Cedrón | `jorge-cedron` | Lista |
 | 71 | Gerhard Friedl | `gerhard-friedl` | Lista |
 | 77 | Maya Deren | `maya-deren` | Lista |
 | 95 | Louis Le Prince | `louis-le-prince` | Lista |
-| 121 | Chantal Akerman | `chantal-akerman` | Lista — identificación del collage pendiente de confirmar |
+| 107 | Jean Epstein | `jean-epstein` | Lista |
+| 133 | Jocelyne Saab | `jocelyne-saab` | Lista |
 
-Las seis placas están en `public/images/plaques/` (1000×1333) con miniaturas en `plaques/thumbs/` (400×533). La hoja de contacto para revisión está en [`docs/plates-contact-sheet.jpg`](docs/plates-contact-sheet.jpg).
+Las ocho placas están en `public/images/plaques/` (1000×1333) con miniaturas en `plaques/thumbs/` (400×533). La hoja de contacto para revisión está en [`docs/plates-contact-sheet.jpg`](docs/plates-contact-sheet.jpg).
 
 ## Subida de fotografías (endpoint)
 
@@ -157,7 +160,7 @@ npm run build
 ## Estado y pendientes
 
 - Confirmar con la autora que el collage `f26e4aff…` corresponde a Chantal Akerman (y no a Jocelyne Saab).
-- Fotografiar las esquelas faltantes (Apertura, Shepitko, Epstein, Saab, Haneda) y añadirlas al pipeline.
+- Fotografiar las esquelas faltantes (Akerman, Shepitko, Haneda) y añadirlas al pipeline.
 - Añadir portada del libro (`public/images/cover.jpg`) y audio si se decide incluir en v1.
 - Revisar enlaces y licencias de las películas antes de activar la sala de proyección.
 
