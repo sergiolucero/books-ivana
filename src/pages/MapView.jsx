@@ -17,6 +17,91 @@ function project(lat, lon) {
   return { x, y }
 }
 
+const LABEL_H = 28
+const LABEL_PAD = 8
+
+function labelWidth(name) {
+  return Math.max(54, name.length * 6.2 + 16)
+}
+
+function overlaps(a, b) {
+  return (
+    Math.abs(a.lx - b.lx) < (a.w + b.w) / 2 + LABEL_PAD &&
+    Math.abs(a.ly - b.ly) < (a.h + b.h) / 2 + 8
+  )
+}
+
+// Cartographic label placement: start each director label at its place and
+// relax overlapping boxes apart while gently pulling them back to their anchor.
+// Leader lines connect displaced labels to the exact dot on the map.
+function placeLabels(list) {
+  const items = list.map((p, index) => {
+    const w = labelWidth(p.chapter.name)
+    const h = LABEL_H
+    const angle = index * 2.399963229728653
+    return {
+      p,
+      index,
+      w,
+      h,
+      ax: p.x,
+      ay: p.y,
+      lx: p.x + Math.cos(angle) * 0.5,
+      ly: p.y + Math.sin(angle) * 0.5,
+    }
+  })
+
+  const clamp = (it) => {
+    it.lx = Math.min(W - it.w / 2 - 4, Math.max(it.w / 2 + 4, it.lx))
+    it.ly = Math.min(H - it.h / 2 - 4, Math.max(it.h / 2 + 4, it.ly))
+  }
+
+  const relax = (iterations, spring) => {
+    for (let iter = 0; iter < iterations; iter++) {
+      if (spring > 0) {
+        for (const it of items) {
+          it.lx += (it.ax - it.lx) * spring
+          it.ly += (it.ay - it.ly) * spring
+        }
+      }
+      for (let i = 0; i < items.length; i++) {
+        for (let j = i + 1; j < items.length; j++) {
+          const a = items[i]
+          const b = items[j]
+          let dx = b.lx - a.lx
+          let dy = b.ly - a.ly
+          const overlapX = (a.w + b.w) / 2 + LABEL_PAD - Math.abs(dx)
+          const overlapY = (a.h + b.h) / 2 + 6 - Math.abs(dy)
+          if (overlapX <= 0 || overlapY <= 0) continue
+          if (Math.abs(dx) < 0.001) dx = a.index < b.index ? -0.2 : 0.2
+          if (Math.abs(dy) < 0.001) dy = a.index < b.index ? -0.2 : 0.2
+          if (overlapX < overlapY) {
+            const dir = dx >= 0 ? 1 : -1
+            a.lx -= dir * overlapX * 0.28
+            b.lx += dir * overlapX * 0.28
+          } else {
+            const dir = dy >= 0 ? 1 : -1
+            a.ly -= dir * overlapY * 0.28
+            b.ly += dir * overlapY * 0.28
+          }
+        }
+      }
+      for (const it of items) clamp(it)
+    }
+  }
+
+  relax(320, 0.012)
+  relax(220, 0)
+
+  for (const it of items) {
+    it.p.lx = it.lx
+    it.p.ly = it.ly
+    it.p.w = it.w
+    it.p.h = it.h
+    it.p.leader = Math.hypot(it.lx - it.ax, it.ly - it.ay) > 5
+  }
+}
+
 export default function MapView() {
   const [selectedId, setSelectedId] = useState(null)
 
@@ -42,27 +127,7 @@ export default function MapView() {
         })
       })
     }
-    // Group markers sharing (nearly) the same coordinates and fan them out.
-    const groups = new Map()
-    for (const p of list) {
-      const key = `${p.lat.toFixed(2)}|${p.lon.toFixed(2)}`
-      if (!groups.has(key)) groups.set(key, [])
-      groups.get(key).push(p)
-    }
-    for (const group of groups.values()) {
-      const n = group.length
-      group.forEach((p, i) => {
-        if (n > 1) {
-          const angle = -Math.PI / 2 + (2 * Math.PI * i) / n
-          const r = 16
-          p.px = p.x + Math.cos(angle) * r
-          p.py = p.y + Math.sin(angle) * r
-        } else {
-          p.px = p.x
-          p.py = p.y
-        }
-      })
-    }
+    placeLabels(list)
     return list
   }, [])
 
@@ -74,7 +139,7 @@ export default function MapView() {
       <h1>Mapa</h1>
       <p className="hero__lede">
         Nacimientos, muertes, exilios y rodajes de las diez cineastas y cineastas del libro.
-        Los puntos llevan el número de página; selecciona uno para abrir su esquela.
+        Los puntos llevan el nombre de cada cineasta; selecciona uno para abrir su esquela.
       </p>
 
       <div className="map-layout">
@@ -98,6 +163,27 @@ export default function MapView() {
                   return <line key={lat} x1="0" y1={y} x2={W} y2={y} />
                 })}
               </g>
+              <g aria-hidden="true">
+                {places.filter((p) => p.leader).map((p) => (
+                  <line
+                    key={`leader-${p.id}`}
+                    x1={p.x}
+                    y1={p.y}
+                    x2={p.lx}
+                    y2={p.ly}
+                    className={`map-leader${selectedId === p.id ? ' map-leader--active' : ''}`}
+                  />
+                ))}
+                {places.map((p) => (
+                  <circle
+                    key={`dot-${p.id}`}
+                    cx={p.x}
+                    cy={p.y}
+                    r="2.7"
+                    className={`map-dot${selectedId === p.id ? ' map-dot--active' : ''}`}
+                  />
+                ))}
+              </g>
             </svg>
 
             {places.map((p) => (
@@ -106,20 +192,20 @@ export default function MapView() {
                 type="button"
                 className={`map-pin${selectedId === p.id ? ' map-pin--active' : ''}`}
                 style={{
-                  left: `${(p.px / W) * 100}%`,
-                  top: `${(p.py / H) * 100}%`,
+                  left: `${(p.lx / W) * 100}%`,
+                  top: `${(p.ly / H) * 100}%`,
                 }}
                 onClick={() => setSelectedId(p.id)}
                 aria-label={`${p.chapter.name}: ${p.label}`}
                 aria-pressed={selectedId === p.id}
                 title={`${p.chapter.name} — ${p.label}`}
               >
-                {p.chapter.page}
+                {p.chapter.name}
               </button>
             ))}
           </div>
           <p className="map-caption">
-            Natural Earth 110m · proyección equirectangular · cada punto indica la página del libro.
+            Natural Earth 110m · proyección equirectangular · cada punto lleva el nombre de su cineasta.
           </p>
         </div>
 
@@ -136,7 +222,7 @@ export default function MapView() {
           ) : (
             <div className="map-detail map-detail--empty">
               <p className="eyebrow">Selecciona un punto</p>
-              <p>Cada marca del mapa corresponde a una página del libro. Elige un lugar para ver su esquela.</p>
+              <p>Cada marca del mapa lleva el nombre de un cineasta. Elige un lugar para ver su esquela.</p>
             </div>
           )}
 

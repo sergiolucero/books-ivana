@@ -43,7 +43,7 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 - **Apertura (`/apertura`)**: nota editorial, instrucciones de uso y tira con las ocho esquelas ya procesadas.
 - **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, breve nota de Wikipedia con enlaces a Wikipedia e IMDb, filmografía, sala de proyección con extractos de YouTube (carga diferida) y navegación por página anterior/siguiente.
 - **Cronología (`/timeline`)**: orden cronológico por año de muerte; cada autor figura sólo con su año de muerte, respetando las marcas tipográficas del libro (`“1890”`, `¿?`).
-- **Mapa (`/mapa`)**: mapa mundial interactivo (SVG con datos Natural Earth) con nacimientos, muertes, exilios y rodajes; los puntos llevan el número de página y enlazan a cada esquela.
+- **Mapa (`/mapa`)**: mapa mundial interactivo (SVG con datos Natural Earth) con nacimientos, muertes, exilios y rodajes; los puntos llevan el nombre de cada cineasta (con líneas guía cuando el mapa está muy poblado) y enlazan a cada esquela.
 - **Cineastas relacionados**: cada ficha propone realizadores afines y una película de referencia (p. ej. Abbas Kiarostami, *El viento nos llevará*, 1999, para Forugh Farrokhzad).
 - **Esquelas relacionadas**: cada ficha sugiere otros capítulos del libro con una breve razón editorial del vínculo.
 - **Subir fotos (`/subir`)**: formulario para subir fotografías de páginas del libro; requiere el servidor Node incluido, que expone `POST /api/upload` y guarda los archivos en `source-images/`.
