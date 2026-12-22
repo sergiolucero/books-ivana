@@ -11,6 +11,10 @@ function embedUrl(item) {
     return m ? `https://player.vimeo.com/video/${m[1]}` : null
   }
   if (item.provider === 'archive') return item.url
+  if (item.provider === 'dailymotion') {
+    const m = item.url.match(/dailymotion\.com\/(?:video|embed\/video|hub)\/([A-Za-z0-9]+)/)
+    return m ? `https://www.dailymotion.com/embed/video/${m[1]}` : null
+  }
   return null
 }
 
