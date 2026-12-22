@@ -10,6 +10,7 @@ export default function NavHeader() {
       <div className="site-header__top">
         <Link to="/" className="brand">
           <span className="brand__title">Performance mortuoria</span>
+          <span className="brand__author">Ivana Peric Maluk</span>
           <span className="brand__sub">Compañero de lectura</span>
         </Link>
         <nav className="site-nav" aria-label="Navegación principal">
