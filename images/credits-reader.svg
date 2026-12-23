@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+  <title id="title">Lector con pinta de matemático y goatee</title>
+  <desc id="desc">Ilustración lineal de un lector de anteojos redondos, cabello despeinado y goatee, sosteniendo un libro abierto entre símbolos matemáticos.</desc>
+
+  <!-- medallón de fondo -->
+  <circle cx="180" cy="180" r="168" fill="#f4f1ea" stroke="#cfc9bd" stroke-width="2"/>
+  <circle cx="180" cy="180" r="158" fill="none" stroke="#cfc9bd" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <!-- símbolos flotantes -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">
+    <text x="66" y="102" font-size="42" fill="#7a2f2a">π</text>
+    <text x="266" y="98" font-size="36" fill="#1a1714">∑</text>
+    <text x="286" y="140" font-size="22" fill="#7b766d">∞</text>
+    <text x="48" y="146" font-size="22" fill="#7b766d">√x</text>
+  </g>
+  <g fill="none" stroke="#7b766d" stroke-width="1.4">
+    <circle cx="96" cy="72" r="5"/>
+    <path d="M278 66 l14 7 -14 7 z"/>
+  </g>
+
+  <!-- hombros y chaqueta -->
+  <path d="M64 336 C68 286 104 256 148 246 L212 246 C256 256 292 286 296 336 Z" fill="#e9e3d7" stroke="#1a1714" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M148 246 L180 286 L212 246" fill="#f4f1ea" stroke="#1a1714" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118 336 C120 302 132 274 148 258" fill="none" stroke="#1a1714" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M242 336 C240 302 228 274 212 258" fill="none" stroke="#1a1714" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M180 286 L180 336" fill="none" stroke="#1a1714" stroke-width="2.5"/>
+
+  <!-- cuello -->
+  <path d="M158 210 L156 250 C166 258 194 258 204 250 L202 210 Z" fill="#f4f1ea" stroke="#1a1714" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- cabeza -->
+  <path d="M130 132 C130 92 150 70 180 70 C210 70 230 92 230 132 L230 150 C230 186 208 212 180 212 C152 212 130 186 130 150 Z" fill="#f8f5ee" stroke="#1a1714" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- orejas -->
+  <path d="M130 136 C119 134 117 154 129 160" fill="#f8f5ee" stroke="#1a1714" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M230 136 C241 134 243 154 231 160" fill="#f8f5ee" stroke="#1a1714" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- cabello de matemático despeinado -->
+  <path d="M126 134 C116 82 146 48 184 50 C222 48 246 82 234 136 C230 116 224 100 210 92 C196 82 166 80 148 96 C138 106 132 120 126 134 Z" fill="#1a1714"/>
+  <path d="M152 60 C162 44 184 40 198 50" fill="none" stroke="#1a1714" stroke-width="4" stroke-linecap="round"/>
+  <path d="M198 54 C214 52 228 64 232 82" fill="none" stroke="#1a1714" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- cejas -->
+  <path d="M140 116 C148 109 160 109 168 114" fill="none" stroke="#1a1714" stroke-width="4" stroke-linecap="round"/>
+  <path d="M192 114 C200 109 212 109 220 116" fill="none" stroke="#1a1714" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- anteojos redondos -->
+  <g fill="rgba(255,255,255,0.45)" stroke="#1a1714" stroke-width="3.4">
+    <circle cx="154" cy="140" r="19"/>
+    <circle cx="206" cy="140" r="19"/>
+  </g>
+  <path d="M173 140 L187 140" fill="none" stroke="#1a1714" stroke-width="3.2"/>
+  <path d="M135 137 L126 133 M225 137 L234 133" fill="none" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- ojos -->
+  <circle cx="154" cy="141" r="2.8" fill="#1a1714"/>
+  <circle cx="206" cy="141" r="2.8" fill="#1a1714"/>
+  <path d="M146 134 C151 131 157 131 162 134 M198 134 C203 131 209 131 214 134" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- nariz -->
+  <path d="M180 144 C177 155 175 162 183 165 C187 166 190 164 191 161" fill="none" stroke="#1a1714" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- bigote -->
+  <path d="M157 177 C165 170 175 171 180 175 C185 171 195 170 203 177 C197 177 190 180 180 181 C170 180 163 177 157 177 Z" fill="#1a1714"/>
+
+  <!-- goatee -->
+  <path d="M166 183 C172 184 176 185 180 185 C184 185 188 184 194 183 C193 197 189 207 180 218 C171 207 167 197 166 183 Z" fill="#1a1714"/>
+  <path d="M173 190 C176 194 184 194 187 190" fill="none" stroke="#f8f5ee" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- mejillas y arrugas de estudio -->
+  <path d="M142 164 C145 168 148 170 152 171 M218 164 C215 168 212 170 208 171" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- corbata de moño -->
+  <path d="M180 258 L160 248 L160 270 Z M180 258 L200 248 L200 270 Z" fill="#7a2f2a" stroke="#1a1714" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="180" cy="259" r="5" fill="#7a2f2a" stroke="#1a1714" stroke-width="2.4"/>
+
+  <!-- libro abierto -->
+  <g stroke="#1a1714" stroke-linejoin="round">
+    <path d="M82 296 C112 284 150 290 180 306 L180 350 C150 334 112 328 82 340 Z" fill="#fbf8f2" stroke-width="3.6"/>
+    <path d="M278 296 C248 284 210 290 180 306 L180 350 C210 334 248 328 278 340 Z" fill="#fbf8f2" stroke-width="3.6"/>
+    <path d="M76 300 C108 288 148 294 180 310 C212 294 252 288 284 300 L284 306 C252 294 212 300 180 316 C148 300 108 294 76 306 Z" fill="#7a2f2a" stroke-width="2.2"/>
+    <path d="M180 306 L180 350" fill="none" stroke-width="3.6"/>
+    <path d="M98 308 C120 302 144 305 164 315 M98 320 C120 314 144 317 164 327 M196 315 C216 305 240 302 262 308 M196 327 C216 317 240 314 262 320" fill="none" stroke-width="1.8" opacity="0.6"/>
+  </g>
+  <text x="112" y="307" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="17" fill="#7a2f2a">π</text>
+
+  <!-- manos -->
+  <g fill="#f8f5ee" stroke="#1a1714" stroke-width="3.2" stroke-linejoin="round">
+    <path d="M78 318 C70 308 76 296 88 294 C98 292 104 300 100 310 C96 320 86 324 78 318 Z"/>
+    <path d="M282 318 C290 308 284 296 272 294 C262 292 256 300 260 310 C264 320 274 324 282 318 Z"/>
+  </g>
+</svg>
