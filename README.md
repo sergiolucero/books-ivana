@@ -44,9 +44,17 @@ Para levantar el servidor sin abrir el navegador: `NO_OPEN=1 ./start.sh`.
 - **Ficha de cineasta (`/chapter/:slug`)**: placa en visor ampliable, transcripción en su idioma original (con soporte RTL para el persa), traducción, reseña, breve nota de Wikipedia con enlaces a Wikipedia e IMDb, filmografía, sala de proyección con extractos de YouTube (carga diferida) y navegación por página anterior/siguiente.
 - **Cronología (`/timeline`)**: orden cronológico por año de muerte; cada autor figura sólo con su año de muerte, respetando las marcas tipográficas del libro (`“1890”`, `¿?`).
 - **Mapa (`/mapa`)**: mapa mundial interactivo (SVG con datos Natural Earth) con nacimientos, muertes, exilios y rodajes; los puntos llevan el nombre de cada cineasta (con líneas guía cuando el mapa está muy poblado) y enlazan a cada esquela.
+- **Radio (`/radio`)**: nombres de las canciones y temas de las bandas sonoras de las diez cineastas y cineastas, agrupados por autora y película, con un espacio reservado para la playlist de Spotify.
 - **Cineastas relacionados**: cada ficha propone realizadores afines y una película de referencia (p. ej. Abbas Kiarostami, *El viento nos llevará*, 1999, para Forugh Farrokhzad).
 - **Esquelas relacionadas**: cada ficha sugiere otros capítulos del libro con una breve razón editorial del vínculo.
 - **Subir fotos (`/subir`)**: formulario para subir fotografías de páginas del libro; requiere el servidor Node incluido, que expone `POST /api/upload` y guarda los archivos en `source-images/`.
+
+## Radio (`/radio`)
+
+Cada cineasta tiene su «emisora» con las canciones o temas de sus bandas sonoras (por ahora sólo los nombres, sin reproducción). Los datos viven en `radio` / `radioNote` dentro de `src/data/chapters.json`.
+
+La playlist de Spotify aún no está conectada: la columna lateral muestra un espacio reservado. Cuando esté lista, basta definir `VITE_SPOTIFY_EMBED_URL=https://open.spotify.com/embed/playlist/<id>` al compilar (o editar la constante `SPOTIFY_EMBED_URL` en `src/pages/RadioPage.jsx`) para que el reproductor aparezca en ese hueco.
+
 - **Marcadores tipográficos** para las esquelas pendientes: Chantal Akerman, Larisa Shepitko y Sumiko Haneda.
 - **Accesibilidad**: HTML semántico, textos alternativos por placa, foco visible, `prefers-reduced-motion` y transcripciones con `lang`/`dir`.
 
@@ -142,7 +150,7 @@ Requiere Python 3 con OpenCV y NumPy. Para añadir una esquela nueva: colocar la
     ├── data/chapters.json   # 11 capítulos: metadatos, placas, transcripciones
     ├── data/worldLand.js    # Silueta mundial (Natural Earth 110m, dominio público)
     ├── components/          # NavHeader, PolaroidCard, PlateViewer, ScreeningRoom
-    ├── pages/               # Home, Apertura, FilmmakerPage, TimelineView, MapView, UploadPage
+    ├── pages/               # Home, Apertura, FilmmakerPage, TimelineView, MapView, RadioPage, UploadPage
     ├── App.jsx, main.jsx, index.css, assets.js
 ```
 

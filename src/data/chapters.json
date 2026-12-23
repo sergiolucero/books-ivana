@@ -120,7 +120,9 @@
         "year": 1996,
         "reason": "Cine poético iraní: memoria, infancia y verdad puesta en escena."
       }
-    ]
+    ],
+    "radio": [],
+    "radioNote": "La casa es negra se sostiene en la recitación poética y el sonido directo; no tiene canciones con título."
   },
   {
     "id": "jorge-cedron",
@@ -218,7 +220,9 @@
         "year": 1973,
         "reason": "Clandestinidad y cine de resistencia argentino; ambos pagaron un precio por su obra."
       }
-    ]
+    ],
+    "radio": [],
+    "radioNote": "No se registran canciones con título en la banda sonora de Operación Masacre."
   },
   {
     "id": "larisa-shepitko",
@@ -329,7 +333,28 @@
         "year": 1985,
         "reason": "El horror de la guerra desde el rostro humano; Klimov fue su compañero y continuó su memoria."
       }
-    ]
+    ],
+    "radio": [
+      {
+        "title": "The Ascent Suite: I. Sotnikov’s Death",
+        "artist": "Alfred Schnittke",
+        "film": "El ascenso",
+        "year": 1977
+      },
+      {
+        "title": "The Ascent Suite: II. On the Sleigh",
+        "artist": "Alfred Schnittke",
+        "film": "El ascenso",
+        "year": 1977
+      },
+      {
+        "title": "The Ascent Suite: III. Remorse",
+        "artist": "Alfred Schnittke",
+        "film": "El ascenso",
+        "year": 1977
+      }
+    ],
+    "radioNote": "Temas de la suite sinfónica de El ascenso (Alfred Schnittke); la película no incluye canciones vocales."
   },
   {
     "id": "gerhard-friedl",
@@ -420,7 +445,9 @@
         "year": 2005,
         "reason": "El trabajo y sus rituales filmados con precisión conceptual."
       }
-    ]
+    ],
+    "radio": [],
+    "radioNote": "No se registran canciones con título en Hat Wolff von Amerongen Konkursdelikte begangen?."
   },
   {
     "id": "maya-deren",
@@ -550,7 +577,58 @@
         "year": 1947,
         "reason": "Danza, deseo y ceremonial en el cine underground."
       }
-    ]
+    ],
+    "radio": [
+      {
+        "title": "Ghede Nimbo (Mahi)",
+        "artist": "Tradición haitiana · grabaciones de Maya Deren",
+        "film": "Voices of Haiti",
+        "year": 1953
+      },
+      {
+        "title": "Po’ Drapeaux",
+        "artist": "Tradición haitiana · grabaciones de Maya Deren",
+        "film": "Voices of Haiti",
+        "year": 1953
+      },
+      {
+        "title": "Creole O Voudoun (Yanvalou)",
+        "artist": "Tradición haitiana · grabaciones de Maya Deren",
+        "film": "Voices of Haiti",
+        "year": 1953
+      },
+      {
+        "title": "Ayizan Marche (Zepaules)",
+        "artist": "Tradición haitiana · grabaciones de Maya Deren",
+        "film": "Voices of Haiti",
+        "year": 1953
+      },
+      {
+        "title": "Miro Miba (Congo)",
+        "artist": "Tradición haitiana · grabaciones de Maya Deren",
+        "film": "Voices of Haiti",
+        "year": 1953
+      },
+      {
+        "title": "Zulie Banda (Banda)",
+        "artist": "Tradición haitiana · grabaciones de Maya Deren",
+        "film": "Voices of Haiti",
+        "year": 1953
+      },
+      {
+        "title": "Meshes of the Afternoon",
+        "artist": "Teiji Ito",
+        "film": "Meshes of the Afternoon",
+        "year": 1959
+      },
+      {
+        "title": "The Very Eye of Night",
+        "artist": "Teiji Ito",
+        "film": "The Very Eye of Night",
+        "year": 1958
+      }
+    ],
+    "radioNote": "Cantos rituales haitianos grabados por Deren y piezas de Teiji Ito para sus películas."
   },
   {
     "id": "louis-le-prince",
@@ -657,7 +735,9 @@
         "year": 1902,
         "reason": "Del invento técnico a la fantasía cinematográfica."
       }
-    ]
+    ],
+    "radio": [],
+    "radioNote": "Cine mudo de 1888, anterior al sonido grabado: no existe banda sonora."
   },
   {
     "id": "jean-epstein",
@@ -761,7 +841,9 @@
         "year": 1928,
         "reason": "El primer plano como paisaje espiritual."
       }
-    ]
+    ],
+    "radio": [],
+    "radioNote": "La música de Le Tempestaire es instrumental (Yves Baudrier); no hay canciones con título registradas."
   },
   {
     "id": "chantal-akerman",
@@ -882,7 +964,28 @@
         "year": 2008,
         "reason": "Precariedad y desplazamiento con una economía formal afín."
       }
-    ]
+    ],
+    "radio": [
+      {
+        "title": "Les Amants d’un Jour",
+        "artist": "Édith Piaf",
+        "film": "Les rendez-vous d’Anna",
+        "year": 1978
+      },
+      {
+        "title": "Gossip Song",
+        "artist": "Chantal Akerman",
+        "film": "Golden Eighties",
+        "year": 1986
+      },
+      {
+        "title": "Cette nuit",
+        "artist": "Chantal Akerman",
+        "film": "Golden Eighties",
+        "year": 1986
+      }
+    ],
+    "radioNote": "Canciones de Les rendez-vous d’Anna y Golden Eighties; Jeanne Dielman y News from Home no llevan música."
   },
   {
     "id": "jocelyne-saab",
@@ -1007,7 +1110,34 @@
         "year": 1998,
         "reason": "Memoria palestina y cine documental de mujeres."
       }
-    ]
+    ],
+    "radio": [
+      {
+        "title": "Min, Min?",
+        "artist": "Mohamed Mounir",
+        "film": "Dunia",
+        "year": 2005
+      },
+      {
+        "title": "Dunia Ya Dunia",
+        "artist": "Mohamed Mounir",
+        "film": "Dunia",
+        "year": 2005
+      },
+      {
+        "title": "Etawh fi al-Shaware",
+        "artist": "Mohamed Mounir",
+        "film": "Dunia",
+        "year": 2005
+      },
+      {
+        "title": "Eih Howa El Hob?",
+        "artist": "Mohamed Mounir",
+        "film": "Dunia",
+        "year": 2005
+      }
+    ],
+    "radioNote": "Canciones de Dunia (2005) interpretadas por Mohamed Mounir."
   },
   {
     "id": "sumiko-haneda",
@@ -1098,6 +1228,8 @@
         "year": 1997,
         "reason": "Tiempo cotidiano, comunidad y herencia del documental japonés."
       }
-    ]
+    ],
+    "radio": [],
+    "radioNote": "El sonido de sus documentales es principalmente directo; no se registran canciones con título."
   }
 ]

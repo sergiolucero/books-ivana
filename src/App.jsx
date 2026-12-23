@@ -5,6 +5,7 @@ import Apertura from './pages/Apertura.jsx'
 import FilmmakerPage from './pages/FilmmakerPage.jsx'
 import TimelineView from './pages/TimelineView.jsx'
 import MapView from './pages/MapView.jsx'
+import RadioPage from './pages/RadioPage.jsx'
 import UploadPage from './pages/UploadPage.jsx'
 import { asset } from './assets.js'
 
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/chapter/:slug" element={<FilmmakerPage />} />
           <Route path="/timeline" element={<TimelineView />} />
           <Route path="/mapa" element={<MapView />} />
+          <Route path="/radio" element={<RadioPage />} />
           <Route path="/subir" element={<UploadPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

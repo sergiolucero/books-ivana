@@ -1718,3 +1718,221 @@ main {
   }
   .polaroid { transform: none; }
 }
+
+/* ---------- Radio ---------- */
+
+.radio-page {
+  padding: clamp(2rem, 5vw, 3.5rem) 0 4rem;
+}
+
+.radio-page h1 { margin-bottom: 0.25em; }
+
+.radio-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: clamp(1.4rem, 3vw, 2.6rem);
+  align-items: start;
+  margin-top: 2rem;
+}
+
+.radio-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.radio-station {
+  border-top: 2px solid var(--ink);
+  padding-top: 0.9rem;
+}
+
+.radio-station__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.7rem;
+}
+
+.radio-station__kicker {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.15rem;
+}
+
+.radio-station__head h2 {
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  margin: 0;
+}
+
+.radio-station__death {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--graphite);
+  white-space: nowrap;
+}
+
+.radio-tracks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.radio-track {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.55rem 0.1rem;
+  border-bottom: 1px dotted var(--rule);
+}
+
+.radio-track__index {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  color: var(--graphite);
+  letter-spacing: 0.06em;
+  min-width: 1.5rem;
+}
+
+.radio-track__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  min-width: 0;
+}
+
+.radio-track__title {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.radio-track__meta {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--graphite);
+}
+
+.radio-note {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0.2rem 0 0;
+}
+
+.radio-note--caption {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  color: var(--graphite);
+  margin-top: 0.6rem;
+}
+
+.radio-station__link {
+  display: inline-block;
+  margin-top: 0.65rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.radio-station__link:hover,
+.radio-station__link:focus-visible {
+  border-bottom-color: var(--accent);
+}
+
+.radio-side {
+  position: sticky;
+  top: 7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.radio-aside__label {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--graphite);
+  margin: 0 0 0.55rem;
+}
+
+.radio-spotify {
+  border: 1px solid var(--rule);
+  background: var(--paper-plate);
+  padding: 1rem;
+}
+
+.radio-spotify--placeholder {
+  border-style: dashed;
+  border-color: var(--graphite);
+  min-height: 352px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.4rem;
+}
+
+.radio-spotify__art {
+  color: var(--accent);
+  margin: 0.2rem 0 0.8rem;
+}
+
+.radio-spotify__title {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+}
+
+.radio-spotify__note {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--graphite);
+  margin: 0;
+  max-width: 24ch;
+}
+
+.radio-spotify__embed {
+  display: block;
+  width: 100%;
+  min-height: 352px;
+  border: 0;
+  border-radius: 6px;
+}
+
+.radio-side__meta {
+  border-top: 1px solid var(--rule);
+  padding-top: 0.85rem;
+}
+
+.radio-side__meta p {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  color: var(--graphite);
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .radio-layout { grid-template-columns: 1fr; }
+  .radio-side { position: static; order: -1; }
+  .radio-spotify--placeholder { min-height: 220px; }
+}

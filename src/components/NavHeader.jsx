@@ -18,6 +18,7 @@ export default function NavHeader() {
           <NavLink to="/apertura">Apertura</NavLink>
           <NavLink to="/timeline">Cronología</NavLink>
           <NavLink to="/mapa">Mapa</NavLink>
+          <NavLink to="/radio">Radio</NavLink>
           {!STATIC_DEMO && <NavLink to="/subir">Subir fotos</NavLink>}
         </nav>
       </div>
