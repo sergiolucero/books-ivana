@@ -156,6 +156,30 @@ Requiere Python 3 con OpenCV y NumPy. Para añadir una esquela nueva: colocar la
 
 El contenido se edita en `src/data/chapters.json`. Cada capítulo incluye su página, fechas, país, coordenadas, objeto `plate` (`image`, `thumb`, `alt`, `language`, `dir`, `originalText`, `translation`, `caption`) y `filmography`/`media`/`links`.
 
+## Generar la playlist de Spotify
+
+El script `scripts/generate-spotify-playlist.py` lee las pistas del campo `radio` de `src/data/chapters.json`, las busca en Spotify y crea la playlist (o añade las pistas a una existente).
+
+1. Crea una app en [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard).
+2. En la configuración de la app añade el Redirect URI `http://127.0.0.1:8888/callback`.
+3. Copia `.env.spotify.example` a `.env.spotify` y rellena `SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`.
+4. Ejecuta:
+
+```bash
+python scripts/generate-spotify-playlist.py --dry-run   # revisar coincidencias sin crear nada
+python scripts/generate-spotify-playlist.py            # crear la playlist (abre el login en el navegador)
+python scripts/generate-spotify-playlist.py --playlist-id <id>  # añadir a una playlist existente
+python scripts/generate-spotify-playlist.py --list      # solo listar las pistas locales
+```
+
+Opciones útiles: `--interactive` para elegir a mano entre los resultados, `--private` para crearla privada, `--relogin` para ignorar el token guardado (`.spotify-token.json`, ignorado por git). Si alguna canción no aparece en el catálogo de Spotify, añádela manualmente a `scripts/spotify-overrides.json` con la forma:
+
+```json
+{
+  "maya-deren::Ghede Nimbo (Mahi)": "spotify:track:<id>"
+}
+```
+
 ## Publicación
 
 `vite.config.js` usa `base: './'` y el enrutado es por hash (`HashRouter`), de modo que el build de `dist/` funciona tanto en la raíz de un dominio como en un subdirectorio de GitHub Pages (`performance.quant.cl`, `sergiolucero.github.io/books-ivana/`).
