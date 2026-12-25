@@ -8,3 +8,4 @@ __pycache__/
 !.env.spotify.example
 .spotify-token.json
 .vite/
+source-images/.uploads.json

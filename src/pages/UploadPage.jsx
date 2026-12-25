@@ -1,7 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 
-const API_URL = `${(import.meta.env.BASE_URL || '/').replace(/\/$/, '')}/api/upload`
+const API_BASE = (import.meta.env.BASE_URL || '/').replace(/\/$/, '')
+const API_URL = `${API_BASE}/api/upload`
+const API_UPLOADS = `${API_BASE}/api/uploads`
 const STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === '1'
 
 function formatSize(bytes) {
@@ -16,6 +18,31 @@ export default function UploadPage() {
   const [status, setStatus] = useState('idle')
   const [error, setError] = useState(null)
   const [results, setResults] = useState([])
+  const [uploads, setUploads] = useState([])
+  const [missing, setMissing] = useState([])
+  const [reviewStatus, setReviewStatus] = useState('idle')
+  const [reviewError, setReviewError] = useState(null)
+
+  async function loadUploads() {
+    if (STATIC_DEMO) return
+    setReviewStatus('loading')
+    setReviewError(null)
+    try {
+      const res = await fetch(API_UPLOADS)
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok || !data.ok) throw new Error(data.error || `Error ${res.status} al listar las fotografías.`)
+      setUploads(data.uploads || [])
+      setMissing(data.missing || [])
+      setReviewStatus('done')
+    } catch (err) {
+      setReviewError(err.message || 'No se pudo conectar con el servidor para listar las fotografías.')
+      setReviewStatus('error')
+    }
+  }
+
+  useEffect(() => {
+    loadUploads()
+  }, [])
 
   async function onSubmit(e) {
     e.preventDefault()
@@ -40,6 +67,7 @@ export default function UploadPage() {
       setStatus('done')
       setFiles([])
       e.target.reset()
+      loadUploads()
     } catch (err) {
       setError(err.message || 'No se pudo conectar con el servidor de subida.')
       setStatus('error')
@@ -130,6 +158,70 @@ export default function UploadPage() {
             <code>python scripts/process-plates.py</code>.
           </p>
         </div>
+      )}
+
+      {!STATIC_DEMO && (
+        <section className="review-section" aria-labelledby="review-title">
+          <div className="section-title-row">
+            <h2 id="review-title">Fotografías para revisar</h2>
+            <span className="review-count">
+              {reviewStatus === 'done' ? `${uploads.length} en source-images/` : 'GET /api/uploads'}
+            </span>
+          </div>
+          <p className="review-intro">
+            Estas son las fotografías guardadas en <code>source-images/</code>. Las marcadas
+            «Sin asignar» son candidatas para las esquelas que aún usan marcador tipográfico.
+          </p>
+
+          {missing.length > 0 && (
+            <div className="review-missing">
+              <p className="review-missing__label">Esquelas que aún necesitan placa</p>
+              <ul>
+                {missing.map((m) => (
+                  <li key={m.id}>
+                    <span className="review-missing__page">p. {m.page}</span>
+                    <strong>{m.name}</strong>
+                    <span className="review-missing__dates">{m.deathYear ?? m.dates}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {reviewStatus === 'loading' && <p className="review-loading">Cargando fotografías…</p>}
+          {reviewError && <p className="upload-error" role="alert">{reviewError}</p>}
+
+          {reviewStatus === 'done' && uploads.length === 0 && (
+            <p className="review-loading">Todavía no hay fotografías en <code>source-images/</code>.</p>
+          )}
+
+          {uploads.length > 0 && (
+            <div className="review-grid">
+              {uploads.map((u) => (
+                <article className={`review-card${u.usedAs ? ' review-card--used' : ''}`} key={u.filename}>
+                  <a className="review-card__image" href={u.url} target="_blank" rel="noreferrer">
+                    <img src={u.url} alt={`Fotografía ${u.originalName || u.filename}`} loading="lazy" />
+                  </a>
+                  <div className="review-card__body">
+                    <span className={`review-badge${u.usedAs ? ' review-badge--used' : ''}`}>
+                      {u.usedAs ? `Usada en ${u.usedAs}` : 'Sin asignar'}
+                    </span>
+                    <strong className="review-card__name">{u.originalName || u.filename}</strong>
+                    <code className="review-card__file">{u.filename}</code>
+                    <div className="review-card__meta">
+                      <span>{formatSize(u.size)}</span>
+                      <span>{new Date(u.uploadedAt).toLocaleDateString('es-CL')}</span>
+                    </div>
+                    <div className="review-card__actions">
+                      <a href={u.url} target="_blank" rel="noreferrer">Abrir original ↗</a>
+                      <span className="review-card__endpoint">GET /api/uploads/{u.filename}</span>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
+        </section>
       )}
 
       {!STATIC_DEMO && (

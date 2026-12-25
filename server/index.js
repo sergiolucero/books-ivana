@@ -9,7 +9,70 @@ import { exec } from 'node:child_process'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const UPLOAD_DIR = path.join(ROOT, 'source-images')
+const MANIFEST_FILE = path.join(UPLOAD_DIR, '.uploads.json')
+const CHAPTERS_FILE = path.join(ROOT, 'src', 'data', 'chapters.json')
+const PLATES_SCRIPT = path.join(ROOT, 'scripts', 'process-plates.py')
+const IMAGE_EXT_RE = /\.(jpe?g|png|webp|heic|heif|tiff?)$/i
 fs.mkdirSync(UPLOAD_DIR, { recursive: true })
+
+function readUploadManifest() {
+  try {
+    const data = JSON.parse(fs.readFileSync(MANIFEST_FILE, 'utf8'))
+    return Array.isArray(data) ? data : []
+  } catch {
+    return []
+  }
+}
+
+function appendUploadManifest(files) {
+  if (!files.length) return
+  const entries = readUploadManifest()
+  const now = new Date().toISOString()
+  for (const file of files) {
+    entries.push({
+      filename: file.filename,
+      originalName: file.originalname || file.filename,
+      size: file.size,
+      uploadedAt: now,
+    })
+  }
+  try {
+    fs.writeFileSync(MANIFEST_FILE, JSON.stringify(entries, null, 2) + '\n')
+  } catch (err) {
+    console.warn('No se pudo escribir .uploads.json:', err.message)
+  }
+}
+
+function plateSourceUsage() {
+  const usage = new Map()
+  try {
+    const src = fs.readFileSync(PLATES_SCRIPT, 'utf8')
+    const re = /"([a-z0-9-]+)"\s*:\s*\(\s*"([^"]+)"/g
+    let match
+    while ((match = re.exec(src))) usage.set(match[2], match[1])
+  } catch {
+    // sin script de placas: todas las fotos quedan como no asignadas
+  }
+  return usage
+}
+
+function pendingChapters() {
+  try {
+    const chapters = JSON.parse(fs.readFileSync(CHAPTERS_FILE, 'utf8'))
+    return chapters
+      .filter((c) => c.id !== 'apertura' && c.plate && c.plate.status !== 'ready')
+      .map((c) => ({
+        id: c.id,
+        name: c.name,
+        page: c.page,
+        dates: c.dates || '',
+        deathYear: c.deathYear ?? null,
+        style: c.plate.style || null,
+      }))
+  } catch {
+    return []
+  }
+}
 
 const args = process.argv.slice(2)
 const DEV = args.includes('--dev') || !fs.existsSync(path.join(ROOT, 'dist'))
@@ -72,7 +135,74 @@ app.get('/api/credits', (req, res) => {
 })
 
 app.get('/api/health', (req, res) => {
-  res.json({ ok: true, uploadDir: 'source-images', tokenRequired: Boolean(UPLOAD_TOKEN) })
+  res.json({
+    ok: true,
+    uploadDir: 'source-images',
+    tokenRequired: Boolean(UPLOAD_TOKEN),
+    uploadsEndpoint: '/api/uploads',
+  })
+})
+
+// Lista las fotografías disponibles en source-images/ para revisarlas antes
+// de convertirlas en placas. Incluye las esquelas que aún faltan por cubrir.
+app.get('/api/uploads', (req, res) => {
+  const manifest = new Map(readUploadManifest().map((entry) => [entry.filename, entry]))
+  const usage = plateSourceUsage()
+  let uploads = []
+  try {
+    uploads = fs
+      .readdirSync(UPLOAD_DIR, { withFileTypes: true })
+      .filter((entry) => entry.isFile() && !entry.name.startsWith('.') && IMAGE_EXT_RE.test(entry.name))
+      .map((entry) => {
+        const filename = entry.name
+        const stat = fs.statSync(path.join(UPLOAD_DIR, filename))
+        const meta = manifest.get(filename)
+        return {
+          filename,
+          originalName: meta?.originalName || null,
+          size: stat.size,
+          uploadedAt: meta?.uploadedAt || stat.mtime.toISOString(),
+          url: `/api/uploads/${encodeURIComponent(filename)}`,
+          usedAs: usage.get(filename) || null,
+        }
+      })
+      .sort((a, b) => {
+        if (Boolean(a.usedAs) !== Boolean(b.usedAs)) return a.usedAs ? 1 : -1
+        return new Date(b.uploadedAt) - new Date(a.uploadedAt)
+      })
+  } catch (err) {
+    return res.status(500).json({ ok: false, error: 'No se pudo leer source-images/.' })
+  }
+
+  if (req.query.unused === '1' || req.query.pending === '1') {
+    uploads = uploads.filter((u) => !u.usedAs)
+  }
+
+  res.json({
+    ok: true,
+    uploadDir: 'source-images',
+    count: uploads.length,
+    uploads,
+    missing: pendingChapters(),
+  })
+})
+
+// Sirve una fotografía concreta de source-images/ para revisión.
+app.get('/api/uploads/:filename', (req, res) => {
+  const filename = req.params.filename
+  if (
+    !filename ||
+    filename !== path.basename(filename) ||
+    filename.startsWith('.') ||
+    !IMAGE_EXT_RE.test(filename)
+  ) {
+    return res.status(404).json({ ok: false, error: 'Fotografía no encontrada.' })
+  }
+  const file = path.join(UPLOAD_DIR, filename)
+  if (!fs.existsSync(file)) {
+    return res.status(404).json({ ok: false, error: 'Fotografía no encontrada.' })
+  }
+  res.sendFile(file)
 })
 
 app.post('/api/upload', (req, res, next) => {
@@ -91,6 +221,7 @@ app.post('/api/upload', (req, res, next) => {
         error: 'Envía al menos una imagen en el campo "photos".',
       })
     }
+    appendUploadManifest(files)
     res.status(201).json({
       ok: true,
       uploaded: files.map((f) => ({
@@ -151,6 +282,7 @@ async function start() {
     console.log(`Performance mortuoria server${DEV ? ' (dev)' : ''}`)
     console.log(`  App:     ${url}`)
     console.log(`  Subir:   POST ${url}api/upload  (campo "photos", máx. 20 × 30 MB; ${UPLOAD_TOKEN ? 'token requerido' : 'sin token'})`)
+    console.log(`  Revisar: GET  ${url}api/uploads`)
     console.log(`  Destino: source-images/`)
     if (OPEN) openBrowser(url)
   })

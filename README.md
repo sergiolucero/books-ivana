@@ -94,6 +94,21 @@ curl http://localhost:5173/api/health
 - En producción con backend (`npm run build && npm run serve` o DigitalOcean) el endpoint sigue disponible; en GitHub Pages (estático puro) no hay backend de subida.
 - Tras subir, añadir cada archivo a `PLATES` en `scripts/process-plates.py` y ejecutar el pipeline (la corrección de perspectiva es manual por ahora).
 
+### Revisar las fotografías subidas
+
+El servidor expone también:
+
+```bash
+# Listado JSON de fotografías en source-images/ + esquelas que faltan por cubrir:
+curl http://localhost:5173/api/uploads
+curl http://localhost:5173/api/uploads?unused=1   # sólo las que aún no tienen placa asignada
+
+# Ver una fotografía concreta:
+curl -O http://localhost:5173/api/uploads/<filename>
+```
+
+Cada elemento de `uploads` incluye `filename`, `originalName`, `size`, `uploadedAt`, `url`, `usedAs` (slug de la placa si ya está referenciada en `scripts/process-plates.py`, o `null`) y el listado `missing` con las esquelas pendientes. La página `/#/subir` muestra una galería **«Fotografías para revisar»** con las fotos servidas desde este endpoint, ordenadas con las no asignadas primero.
+
 ## Audio: «La voz»
 
 Cada ficha incluye una sección **La voz** con grabaciones para escuchar a la cineasta:
@@ -144,6 +159,8 @@ Requiere Python 3 con OpenCV y NumPy. Para añadir una esquela nueva: colocar la
 ├── server/index.js          # Servidor Express: app + POST /api/upload
 ├── source-images/           # Fotos originales y fotos subidas
 ├── scripts/process-plates.py
+├── scripts/generate-spotify-playlist.py  # Genera la playlist de Spotify
+├── spotify_pending.md       # Checklist y pistas pendientes de Spotify
 ├── docs/plates-contact-sheet.jpg
 ├── public/images/plaques/   # Placas procesadas + thumbs/
 └── src/
